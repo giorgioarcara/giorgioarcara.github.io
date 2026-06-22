@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Giorgio Arcara">
+
+<title>Guida pratica alla scrittura della tesi di laurea</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="guida-pratica-tesi-laurea_files/libs/clipboard/clipboard.min.js"></script>
+<script src="guida-pratica-tesi-laurea_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="guida-pratica-tesi-laurea_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="guida-pratica-tesi-laurea_files/libs/quarto-html/popper.min.js"></script>
+<script src="guida-pratica-tesi-laurea_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="guida-pratica-tesi-laurea_files/libs/quarto-html/anchor.min.js"></script>
+<link href="guida-pratica-tesi-laurea_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="guida-pratica-tesi-laurea_files/libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="guida-pratica-tesi-laurea_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="guida-pratica-tesi-laurea_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="guida-pratica-tesi-laurea_files/libs/bootstrap/bootstrap-81267100e462c21b3d6c0d5bf76a3417.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Indice</h2>
+   
+  <ul>
+  <li><a href="#introduzione" id="toc-introduzione" class="nav-link active" data-scroll-target="#introduzione">Introduzione</a></li>
+  <li><a href="#ricerca-bibliografica" id="toc-ricerca-bibliografica" class="nav-link" data-scroll-target="#ricerca-bibliografica">Ricerca bibliografica</a>
+  <ul class="collapse">
+  <li><a href="#conoscere-le-parole-chiave" id="toc-conoscere-le-parole-chiave" class="nav-link" data-scroll-target="#conoscere-le-parole-chiave">Conoscere le parole chiave</a></li>
+  <li><a href="#dove-cercare" id="toc-dove-cercare" class="nav-link" data-scroll-target="#dove-cercare">Dove cercare</a></li>
+  <li><a href="#partire-da-review" id="toc-partire-da-review" class="nav-link" data-scroll-target="#partire-da-review">Partire da review</a></li>
+  <li><a href="#come-valutare-un-articolo" id="toc-come-valutare-un-articolo" class="nav-link" data-scroll-target="#come-valutare-un-articolo">Come valutare un articolo</a></li>
+  <li><a href="#organizzare-la-letteratura-software-di-gestione-bibliografica" id="toc-organizzare-la-letteratura-software-di-gestione-bibliografica" class="nav-link" data-scroll-target="#organizzare-la-letteratura-software-di-gestione-bibliografica">Organizzare la letteratura: software di gestione bibliografica</a></li>
+  <li><a href="#utilizzo-di-llm-per-ricerca-letteratura" id="toc-utilizzo-di-llm-per-ricerca-letteratura" class="nav-link" data-scroll-target="#utilizzo-di-llm-per-ricerca-letteratura">Utilizzo di LLM per ricerca letteratura</a></li>
+  <li><a href="#recuperare-i-files-degli-articoli" id="toc-recuperare-i-files-degli-articoli" class="nav-link" data-scroll-target="#recuperare-i-files-degli-articoli">Recuperare i files degli articoli</a></li>
+  </ul></li>
+  <li><a href="#struttura-della-tesi" id="toc-struttura-della-tesi" class="nav-link" data-scroll-target="#struttura-della-tesi">Struttura della tesi</a>
+  <ul class="collapse">
+  <li><a href="#la-struttura-tipica" id="toc-la-struttura-tipica" class="nav-link" data-scroll-target="#la-struttura-tipica">La struttura tipica</a></li>
+  <li><a href="#labstract" id="toc-labstract" class="nav-link" data-scroll-target="#labstract">L’abstract</a></li>
+  <li><a href="#lintroduzione" id="toc-lintroduzione" class="nav-link" data-scroll-target="#lintroduzione">L’introduzione</a></li>
+  <li><a href="#i-metodi" id="toc-i-metodi" class="nav-link" data-scroll-target="#i-metodi">I metodi</a></li>
+  <li><a href="#i-risultati" id="toc-i-risultati" class="nav-link" data-scroll-target="#i-risultati">I risultati</a></li>
+  <li><a href="#la-discussione" id="toc-la-discussione" class="nav-link" data-scroll-target="#la-discussione">La discussione</a></li>
+  <li><a href="#le-conclusioni" id="toc-le-conclusioni" class="nav-link" data-scroll-target="#le-conclusioni">Le conclusioni</a></li>
+  </ul></li>
+  <li><a href="#la-scrittura-della-tesi" id="toc-la-scrittura-della-tesi" class="nav-link" data-scroll-target="#la-scrittura-della-tesi">La scrittura della Tesi</a>
+  <ul class="collapse">
+  <li><a href="#prima-di-cominciare-scrivere" id="toc-prima-di-cominciare-scrivere" class="nav-link" data-scroll-target="#prima-di-cominciare-scrivere">Prima di cominciare scrivere</a></li>
+  <li><a href="#non-aspettare-troppo-prima-di-cominciare-a-scrivere" id="toc-non-aspettare-troppo-prima-di-cominciare-a-scrivere" class="nav-link" data-scroll-target="#non-aspettare-troppo-prima-di-cominciare-a-scrivere">Non aspettare troppo prima di cominciare a scrivere</a></li>
+  <li><a href="#scrivere-ricontrollare-riscrivere-ricontrollare" id="toc-scrivere-ricontrollare-riscrivere-ricontrollare" class="nav-link" data-scroll-target="#scrivere-ricontrollare-riscrivere-ricontrollare">Scrivere, Ricontrollare, Riscrivere, Ricontrollare, …</a></li>
+  <li><a href="#coerenza-nel-presentare-le-informazioni" id="toc-coerenza-nel-presentare-le-informazioni" class="nav-link" data-scroll-target="#coerenza-nel-presentare-le-informazioni">Coerenza nel presentare le informazioni</a></li>
+  <li><a href="#semplicità-nello-stile" id="toc-semplicità-nello-stile" class="nav-link" data-scroll-target="#semplicità-nello-stile">Semplicità nello stile</a></li>
+  <li><a href="#evita-i-colpi-di-scena" id="toc-evita-i-colpi-di-scena" class="nav-link" data-scroll-target="#evita-i-colpi-di-scena">Evita i colpi di scena</a></li>
+  <li><a href="#evita-frasi-passive-evita-nominalizzazioni" id="toc-evita-frasi-passive-evita-nominalizzazioni" class="nav-link" data-scroll-target="#evita-frasi-passive-evita-nominalizzazioni">Evita frasi passive, evita nominalizzazioni</a></li>
+  <li><a href="#ogni-tanto-nel-testo-fare-il-punto-della-situazione" id="toc-ogni-tanto-nel-testo-fare-il-punto-della-situazione" class="nav-link" data-scroll-target="#ogni-tanto-nel-testo-fare-il-punto-della-situazione">Ogni tanto, nel testo, fare il punto della situazione</a></li>
+  <li><a href="#semplificare" id="toc-semplificare" class="nav-link" data-scroll-target="#semplificare">Semplificare</a></li>
+  <li><a href="#utilizzo-di-llm-per-revisione-del-testo" id="toc-utilizzo-di-llm-per-revisione-del-testo" class="nav-link" data-scroll-target="#utilizzo-di-llm-per-revisione-del-testo">Utilizzo di LLM per revisione del testo</a></li>
+  <li><a href="#inserire-citazioni-e-bibliografia-nella-tesi" id="toc-inserire-citazioni-e-bibliografia-nella-tesi" class="nav-link" data-scroll-target="#inserire-citazioni-e-bibliografia-nella-tesi">Inserire citazioni e bibliografia nella tesi</a></li>
+  <li><a href="#figure-e-tabelle" id="toc-figure-e-tabelle" class="nav-link" data-scroll-target="#figure-e-tabelle">Figure e tabelle</a></li>
+  <li><a href="#numeri-e-statistiche-nel-testo" id="toc-numeri-e-statistiche-nel-testo" class="nav-link" data-scroll-target="#numeri-e-statistiche-nel-testo">Numeri e statistiche nel testo</a></li>
+  <li><a href="#la-formattazione" id="toc-la-formattazione" class="nav-link" data-scroll-target="#la-formattazione">La formattazione</a></li>
+  <li><a href="#come-lavorare-col-relatore" id="toc-come-lavorare-col-relatore" class="nav-link" data-scroll-target="#come-lavorare-col-relatore">Come lavorare col relatore</a></li>
+  </ul></li>
+  <li><a href="#plagio-e-originalità" id="toc-plagio-e-originalità" class="nav-link" data-scroll-target="#plagio-e-originalità">Plagio e originalità</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Altri Formati</h2><ul><li><a href="guida-pratica-tesi-laurea.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+</div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Guida pratica alla scrittura della tesi di laurea</h1>
+<p class="subtitle lead">(o un testo scientifico)</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autore</div>
+    <div class="quarto-title-meta-contents">
+             <p>Giorgio Arcara </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Data di Pubblicazione</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">22 giugno 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="Figures/CC_license_3_0.png" class="img-fluid" style="width:3cm"></p>
+<p>Quest’opera è rilasciata sotto licenza <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribuzione 4.0 Internazionale</a> (CC BY 4.0). È consentita la riproduzione, distribuzione e adattamento del materiale per qualsiasi scopo, anche commerciale, purché venga attribuita la paternità dell’opera all’autore originale.</p>
+<p><em>Claude Code (Anthropic) è stato utilizzato come supporto per la revisione del testo e la traduzione in inglese. La responsabilità del contenuto è interamente dell’autore.</em></p>
+<p><a href="guida-pratica-tesi-laurea.pdf" download="" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:0.4em;margin-bottom:1.5em;"> <i class="bi bi-file-earmark-pdf"></i> Scarica PDF </a></p>
+<section id="introduzione" class="level1">
+<h1>Introduzione</h1>
+<p>Questa guida è rivolta a studentesse e studenti che stanno per iniziare, o hanno già iniziato, a scrivere la tesi di laurea. L’obiettivo non è fornire regole assolute ma suggerimenti pratici che possono fare la differenza nella qualità del testo. I consigli qui riportati valgono in generale per qualsiasi testo scientifico.</p>
+</section>
+<section id="ricerca-bibliografica" class="level1">
+<h1>Ricerca bibliografica</h1>
+<section id="conoscere-le-parole-chiave" class="level2">
+<h2 class="anchored" data-anchor-id="conoscere-le-parole-chiave">Conoscere le parole chiave</h2>
+<p>Il primo passo per cercare della letteratura scientifica è quello di conoscere le parole chiave corrette per l’argomento. Queste possono essere trovate insieme al relatore all’inizio e man mano che si sviluppa una conoscenza dell’argomento diventeranno di più e più ricche.</p>
+</section>
+<section id="dove-cercare" class="level2">
+<h2 class="anchored" data-anchor-id="dove-cercare">Dove cercare</h2>
+<p>I principali strumenti per la ricerca bibliografica sono due: <strong><a href="https://scholar.google.com">Google Scholar</a></strong> e <strong><a href="https://pubmed.ncbi.nlm.nih.gov">PubMed</a></strong>.</p>
+<p><strong><a href="https://scholar.google.com">Google Scholar</a></strong> è il punto di partenza più comodo: indicizza una grande quantità di articoli scientifici, tesi e libri. Attenzione però ai <strong>preprint</strong> (ad esempio quelli su <a href="https://www.biorxiv.org">bioRxiv</a> o <a href="https://psyarxiv.com">PsyArXiv</a>): sono lavori non ancora sottoposti a revisione paritaria e i cui risultati potrebbero non essere confermati. Il mio suggerimento non è di non utilizzare queste fonti, ma solo di considerare che non hanno ancora passato il processo di peer-review.</p>
+<p><strong><a href="https://pubmed.ncbi.nlm.nih.gov">PubMed</a></strong> è la banca dati di riferimento per le scienze biomediche. I risultati sono tutti articoli peer-reviewed, quindi più affidabili da questo punto di vista, ma la copertura è più limitata rispetto a Scholar.</p>
+</section>
+<section id="partire-da-review" class="level2">
+<h2 class="anchored" data-anchor-id="partire-da-review">Partire da review</h2>
+<p>Quando si comincia a studiare un argomento nuovo è buona norma partire da review.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Nota">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Nota
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>la ricerca della letteratura andrà fatta più volte durante la scrittura della tesi, anche sulla base di nuove conoscenze, evidenze, che emergeranno nel corso dello studio o discussioni (o lettura di articoli che emergono durante la prima ricerca).</p>
+</div>
+</div>
+</section>
+<section id="come-valutare-un-articolo" class="level2">
+<h2 class="anchored" data-anchor-id="come-valutare-un-articolo">Come valutare un articolo</h2>
+<p>Non tutti gli articoli hanno lo stesso peso. Alcuni criteri utili per valutarne la qualità:</p>
+<ul>
+<li><strong>Peer review</strong>: preferire sempre articoli pubblicati su riviste con revisione paritaria.</li>
+<li><strong>Rivista</strong>: le riviste con alto impact factor sono generalmente più selettive, ma non è l’unico criterio. Conta anche la reputazione nel proprio campo.</li>
+<li><strong>Predatory journals</strong>: esistono riviste che pubblicano qualsiasi lavoro dietro pagamento, senza una reale revisione. Se il nome di una rivista è sconosciuto, vale la pena verificarne la reputazione.</li>
+</ul>
+<p>In caso di dubbio, chiedere al relatore.</p>
+</section>
+<section id="organizzare-la-letteratura-software-di-gestione-bibliografica" class="level2">
+<h2 class="anchored" data-anchor-id="organizzare-la-letteratura-software-di-gestione-bibliografica">Organizzare la letteratura: software di gestione bibliografica</h2>
+<p>Raccogliere articoli in una cartella di PDF non è una strategia. È molto più efficiente usare un <strong>software di gestione bibliografica</strong>, che permette di organizzare gli articoli, aggiungere note e generare automaticamente la bibliografia nella tesi.</p>
+<p>Il più consigliato è <strong><a href="https://www.zotero.org">Zotero</a></strong>: è gratuito, open source, e si integra con Word, LibreOffice e LaTeX. Permette di salvare gli articoli direttamente dal browser con un click e di inserire citazioni nel testo in modo automatico.</p>
+<p>Alternative: <a href="https://www.mendeley.com">Mendeley</a> (gratuito ma con più limitazioni).</p>
+</section>
+<section id="utilizzo-di-llm-per-ricerca-letteratura" class="level2">
+<h2 class="anchored" data-anchor-id="utilizzo-di-llm-per-ricerca-letteratura">Utilizzo di LLM per ricerca letteratura</h2>
+<p>Gli LLM (cioè Large Language Models), come <a href="https://chatgpt.com">ChatGPT</a> o <a href="https://gemini.google.com">Gemini</a>, possono essere un valido aiuto per la letteratura. <strong>La mia raccomandazione è di usarli per cercare articoli ma non per cercare informazioni</strong> o solo citazioni. Gli LLM sono particolarmente utili per ampliare il campo di ricerca o scoprire nuove aree di letteratura rilevante, magari molto rilevanti ma lontane dalle parole chiave che utilizzereste per la ricerca di informazioni. Gli LLM possono essere anche usati per individuare i lavori o concetti rilevanti. Al tempo di scrittura di questo paragrafo (10/11/2025), gli LLM possono infatti fornire informazioni inesatte o addirittura completamente inventate anche se verosimili (in termini tecnici queste risposte sbagliate si chiamano «hallucinations»).</p>
+<p>L’utilizzo corretto è dunque rivolgere domande anche vaghe agli LLM ma poi includere nella tesi soltanto informazioni verificate negli articoli e non basarsi su informazioni riportate direttamente dal LLM. In nessun caso utilizzate «citazioni» (es. <em>Smith et al., 2022. A handbook on clinical neuropsychology, Springer</em>) perché anche queste possono essere completamente inventate.</p>
+</section>
+<section id="recuperare-i-files-degli-articoli" class="level2">
+<h2 class="anchored" data-anchor-id="recuperare-i-files-degli-articoli">Recuperare i files degli articoli</h2>
+<p>Molti articoli sono accessibili gratuitamente. Prima di arrendersi:</p>
+<ul>
+<li>Verificare se l’università fornisce accesso istituzionale (spesso sì, tramite VPN o portale di ateneo).</li>
+<li>Cercare una versione open access su <strong><a href="https://www.ncbi.nlm.nih.gov/pmc/">PubMed Central</a></strong> <!--o tramite l'estensione **[Unpaywall](https://unpaywall.org)** per il browser.--></li>
+<li>Cercare il titolo su <a href="https://scholar.google.com">Google Scholar</a>: spesso esiste un PDF liberamente disponibile.</li>
+<li>Contattare direttamente gli autori via <strong><a href="https://www.researchgate.net">ResearchGate</a></strong> o email: la risposta positiva è molto frequente.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Nota">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Nota
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sci-Hub permette di scaricare articoli aggirando i paywall, ma opera in violazione del diritto d’autore ed è illegale in molti paesi.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="struttura-della-tesi" class="level1">
+<h1>Struttura della tesi</h1>
+<section id="la-struttura-tipica" class="level2">
+<h2 class="anchored" data-anchor-id="la-struttura-tipica">La struttura tipica</h2>
+<p>La struttura della tesi varia a seconda del tipo. Una tesi <strong>compilativa</strong> consiste principalmente in una rassegna della letteratura su un tema; una tesi <strong>sperimentale</strong> include anche la raccolta e l’analisi di dati originali.</p>
+<p>Per una tesi sperimentale, la struttura tipica è:</p>
+<ol type="1">
+<li>Abstract</li>
+<li>Introduzione</li>
+<li>Metodi</li>
+<li>Risultati</li>
+<li>Discussione</li>
+<li>Conclusioni (a volte incluse nella discussione)</li>
+<li>Bibliografia</li>
+</ol>
+<p>Una tesi compilativa non ha i capitoli Metodi e Risultati, ma può avere più capitoli teorici.</p>
+</section>
+<section id="labstract" class="level2">
+<h2 class="anchored" data-anchor-id="labstract">L’abstract</h2>
+<p>L’abstract è un riassunto dell’intera tesi, tipicamente di 150-300 parole. Deve contenere: il problema studiato, gli obiettivi, i metodi, i risultati principali e le conclusioni. È spesso l’ultima cosa che si scrive, ma la prima che il lettore legge.</p>
+</section>
+<section id="lintroduzione" class="level2">
+<h2 class="anchored" data-anchor-id="lintroduzione">L’introduzione</h2>
+<p>L’introduzione ha lo scopo di portare il lettore dal contesto generale al problema specifico della tesi. Una struttura efficace va <strong>dall’ampio al ristretto</strong>: si parte dall’inquadramento generale dell’argomento, si restringe progressivamente alle questioni rilevanti, e si conclude con gli obiettivi specifici dello studio.</p>
+<p>L’ultima parte dell’introduzione deve rendere chiaro al lettore <strong>perché questo studio è stato fatto</strong> e <strong>cosa ci si aspettava di trovare</strong>.</p>
+</section>
+<section id="i-metodi" class="level2">
+<h2 class="anchored" data-anchor-id="i-metodi">I metodi</h2>
+<p>Il capitolo dei metodi deve essere scritto con un livello di dettaglio sufficiente a permettere a un altro ricercatore di <strong>replicare lo studio</strong>. Questo è il criterio guida. Includere: i partecipanti (criteri di inclusione ed esclusione, caratteristiche demografiche), i materiali e gli strumenti utilizzati, la procedura, e le analisi statistiche.</p>
+</section>
+<section id="i-risultati" class="level2">
+<h2 class="anchored" data-anchor-id="i-risultati">I risultati</h2>
+<p>Nel capitolo dei risultati si riportano i dati, senza interpretarli. L’interpretazione va nella discussione. Ogni risultato riportato nel testo deve essere supportato da statistiche; ogni tabella e ogni figura devono essere richiamate nel testo.</p>
+</section>
+<section id="la-discussione" class="level2">
+<h2 class="anchored" data-anchor-id="la-discussione">La discussione</h2>
+<p>La discussione interpreta i risultati e li colloca nel contesto della letteratura. Una struttura efficace:</p>
+<ol type="1">
+<li>Riassumere brevemente i risultati principali.</li>
+<li>Confrontare con la letteratura: cosa confermano o contraddicono i tuoi risultati?</li>
+<li>Spiegare i risultati inaspettati, senza ignorarli.</li>
+<li>Discutere i <strong>limiti dello studio</strong>.</li>
+<li>Indicare possibili sviluppi futuri.</li>
+</ol>
+<p>Evitare di ripetere i risultati in modo esteso: la discussione deve aggiungere interpretazione, non semplicemente ripetere.</p>
+</section>
+<section id="le-conclusioni" class="level2">
+<h2 class="anchored" data-anchor-id="le-conclusioni">Le conclusioni</h2>
+<p>Le conclusioni sono brevi (pochi paragrafi). Riprendono i punti essenziali dell’abstract e aggiungono, se necessario, le implicazioni pratiche o teoriche del lavoro. Non devono introdurre nuovi argomenti.</p>
+</section>
+</section>
+<section id="la-scrittura-della-tesi" class="level1">
+<h1>La scrittura della Tesi</h1>
+<section id="prima-di-cominciare-scrivere" class="level2">
+<h2 class="anchored" data-anchor-id="prima-di-cominciare-scrivere">Prima di cominciare scrivere</h2>
+<p>Prima di cominciare a scrivere la tesi è fondamentale avere in mente uno <strong>schema generale</strong> di quello che si intende scrivere. Cominciando a scrivere senza nessun tipo di traccia si rischia che quello che lo scritto risulti troppo un «flusso di pensiero», difficile da seguire. Un modo utile per procedere è quello di partire con uno schema generale, anche molto vago, e man mano andare nel dettaglio di questo schema.</p>
+<p>Immaginiamo un’ipotetica tesi su una tesi sperimentale che confronti fMRI e MEG per il mappaggio prechirurgico di aree funzionali. Un ipotetico schema dell’introduzione della tesi potrebbe essere questo.</p>
+<ol type="1">
+<li>Introduzione su necessità mappaggio e su principali tecniche.</li>
+<li>L’fMRI nel mappaggio prechirurgico.</li>
+<li>La MEG nel mappaggio prechirurgico.</li>
+<li>Studi su confronti diretti tra MEG ed fMRI nel mappaggio prechirurgico.</li>
+<li>Motivazioni e obiettivi dello studio corrente.</li>
+</ol>
+<p>Questo prima schema, per quanto generale, aiuta ad avere un’idea di massima su che struttura avrà quello che scrivi e permette di essere sicuri di inserire tutti gli argomenti, mantenendo un certo filo logico. Finita questa parte si può comunque ulteriormente nel dettaglio nello schematizzare. Ad esempio: Avere schemi di questo tipo è utile sia per tenere traccia del <strong>filo logico</strong>, sia per assicurarsi che siano <strong>trattati tutti gli argomenti di interesse</strong>.</p>
+<ol type="1">
+<li>Introduzione su necessità mappaggio e su principali tecniche.</li>
+<li>L’fMRI nel mappaggio prechirurgico.
+<ol type="a">
+<li>panoramica degli studi.</li>
+<li>vantaggi dell’fMRI.</li>
+<li>svantaggi dell’fMRI.</li>
+</ol></li>
+<li>La MEG nel mappaggio prechirurgico.
+<ol type="a">
+<li>panoramica degli studi.</li>
+<li>vantaggi della MEG.</li>
+<li>svantaggi della MEG.</li>
+</ol></li>
+<li>Studi su confronti diretti tra MEG ed fMRI.
+<ol type="a">
+<li>studi che trovano vantaggio fMRI.</li>
+<li>studi che trovano vantaggio MEG.</li>
+</ol></li>
+<li>Motivazioni e obiettivi dello studio corrente.</li>
+<li>…</li>
+</ol>
+<p>Un aspetto importante che si può già cominciare a vedere è il mantenimento di una <strong>coerenza interna</strong>. Se parlo sempre di fMRI e poi di MEG, la stessa struttura o lo stesso ordine viene replicato per tutto il testo.</p>
+</section>
+<section id="non-aspettare-troppo-prima-di-cominciare-a-scrivere" class="level2">
+<h2 class="anchored" data-anchor-id="non-aspettare-troppo-prima-di-cominciare-a-scrivere">Non aspettare troppo prima di cominciare a scrivere</h2>
+<p>Anche se avere una struttura aiuta, un errore comunissimo nello scrivere è quello di aspettare di essere pienamente convinti prima di scrivere. Questo è la causa principale del «blocco dello scrittore». Se una prima frase non ci convince del tutto di primo acchito, aspettiamo a scriverla. Assolutamente sbagliato. Sempre meglio scrivere di getto, senza preoccuparsi che tutto sia perfetto subito. La strategia vincente è scrivere senza porsi troppi problemi e piuttosto ricontrollare tante volte. Sarà comunque necessario ricontrollare una o più volte.</p>
+</section>
+<section id="scrivere-ricontrollare-riscrivere-ricontrollare" class="level2">
+<h2 class="anchored" data-anchor-id="scrivere-ricontrollare-riscrivere-ricontrollare">Scrivere, Ricontrollare, Riscrivere, Ricontrollare, …</h2>
+<p>Un errore molto comune (specie nella scrittura di una tesi di laurea) è quello di non ricontrollare adeguatamente il testo scritto. Una strategia usata spesso è quella di prestare molta attenzione nella prima scrittura per evitare di ricontrollare in seguito, per risparmiare tempo. Questo è un errore, perché è pressoché impossibile evitare di commettere errori nella scrittura. Se non ricontrolli il testo l’unico effetto che otterrai sarà quello di causare irritazione nella persona che leggerà la tesi per correggerla, che avrà l’impressione di un lavoro fatto superficialmente. Ricontrollare (più di una volta) è inevitabile. La strategia più adatta per scrivere un testo scientifico è scrivere, anche di getto, e piuttosto ricontrollare varie volte. Solo rileggendo ci si può accorgere di frasi lasciate a metà, di fili logici o argomentazioni poco convincenti, o di errori di battitura. Quando hai finito un paragrafo, un capitolo o comunque una sezione consistente, è utile cercare di analizzare la struttura di quanto scritto. Quale è la struttura del mio testo? Ha un filo logico chiaro? Risulta chiara la connessione tra le varie parti?</p>
+</section>
+<section id="coerenza-nel-presentare-le-informazioni" class="level2">
+<h2 class="anchored" data-anchor-id="coerenza-nel-presentare-le-informazioni">Coerenza nel presentare le informazioni</h2>
+<p>Una cosa che facilita molto il lettore è la coerenza nel testo nel presentare le informazioni. Ad esempio, se parli di pazienti e poi di soggetti di controllo è sempre meglio che tu mantenga questo ordine, nel testo, nelle tabelle, nel presentare i risultati e nelle figure. Questa coerenza rende il testo più semplice da leggere e il lettore può concentrarsi sul contenuto invece che sulla forma.</p>
+</section>
+<section id="semplicità-nello-stile" class="level2">
+<h2 class="anchored" data-anchor-id="semplicità-nello-stile">Semplicità nello stile</h2>
+<p>A volte nello scrivere una tesi di laurea (scientifica) si pensa che lo stile debba essere adeguato e sufficientemente solenne. Sbagliato. Lo stile per una tesi di laurea deve essere semplice. Purché non sia infantile lo stile deve essere semplice e chiaro. Evitare termini ampollosi e troppo aulici che risulteranno innaturali e creeranno l’effetto opposto di quello desiderato: faranno risultare il testo ridicolo.</p>
+<p>Ad esempio non scrivere:</p>
+<blockquote class="blockquote">
+<p><em>molti sono stati gli studi che hanno investigato la differenza…</em></p>
+</blockquote>
+<p>meglio il più naturale:</p>
+<blockquote class="blockquote">
+<p><em>molti studi hanno investigato la differenza …</em></p>
+</blockquote>
+<p>Stessa ragionamento vale per la scelta dei termini. Se esiste un termine semplice per esprimere qualcosa, non cercare il termine insolito o più aulico. I sinonimi vanno bene per evitare ripetizioni, ma invece di usare <em>acciocché</em> meglio usare <em>al fine di</em>.</p>
+</section>
+<section id="evita-i-colpi-di-scena" class="level2">
+<h2 class="anchored" data-anchor-id="evita-i-colpi-di-scena">Evita i colpi di scena</h2>
+<p>Nello scrivere una tesi a volte si ha la tendenza di non rivelare il risultato per mantenere viva l’attenzione del lettore. Sbagliato. Molto spesso è meglio anticipare subito il risultato o la conclusione, in modo da guidare il lettore nell’argomentazione. Se il lettore non capisce dove si vuole andare a parare può perdere interesse nella lettura, che può risultare più difficoltosa.</p>
+</section>
+<section id="evita-frasi-passive-evita-nominalizzazioni" class="level2">
+<h2 class="anchored" data-anchor-id="evita-frasi-passive-evita-nominalizzazioni">Evita frasi passive, evita nominalizzazioni</h2>
+<p>Il testo risulta più semplice da leggere se non ci sono frasi passive. Se possibile, cercare di trasformare le frasi in attive, e limitare l’uso delle passive al minimo. Frasi attive sono più semplici e scorrevoli da leggere. Ad esempio, invece di:</p>
+<blockquote class="blockquote">
+<p><em>i tempi di reazione sono stati influenzati dalla TMS.</em></p>
+</blockquote>
+<p>è meglio:</p>
+<blockquote class="blockquote">
+<p><em>la TMS ha influenzato i tempi di reazione.</em></p>
+</blockquote>
+<p>Un’eccezione è rappresentata nel caso di articoli o tesi scritte da una sola persona: è però più indicato usare l’impersonale. Ad esempio:</p>
+<blockquote class="blockquote">
+<p><em>I dati sono stati analizzati tramite un’ANOVA.</em></p>
+</blockquote>
+<p>Se però gli autori sono più di uno:</p>
+<blockquote class="blockquote">
+<p><em>Abbiamo analizzato i dati tramite un’ANOVA.</em></p>
+</blockquote>
+<p>Meglio evitare anche le nominalizzazioni, cioè l’utilizzo di un nome invece di un verbo. Per esempio invece di:</p>
+<blockquote class="blockquote">
+<p><em>la TMS ha determinato un rallentamento nei tempi di reazione.</em></p>
+</blockquote>
+<p>meglio il più naturale:</p>
+<blockquote class="blockquote">
+<p><em>la TMS ha rallentato i tempi di reazione.</em></p>
+</blockquote>
+</section>
+<section id="ogni-tanto-nel-testo-fare-il-punto-della-situazione" class="level2">
+<h2 class="anchored" data-anchor-id="ogni-tanto-nel-testo-fare-il-punto-della-situazione">Ogni tanto, nel testo, fare il punto della situazione</h2>
+<p>Ogni tanto, specie a fine di un paragrafo, è molto utile fare un «punto della situazione», per riassumere brevemente il contenuto del paragrafo. Questo aiuta il lettore a mettere ordine nelle informazioni che ha letto e lo aiuta a capire come mentalmente può riassumere quanto appena letto. Mettere dei piccoli sunti aiuta anche nella scrittura perché costringe a schematizzare e focalizzarsi sugli aspetti principali, portando ad una maggiore consapevolezza di quanto si ha appena scritto.</p>
+</section>
+<section id="semplificare" class="level2">
+<h2 class="anchored" data-anchor-id="semplificare">Semplificare</h2>
+<p>Nel testo è sempre meglio cercare di semplificare il più possibile. Nelle fasi di rilettura è sempre bene chiedersi: Potrei semplificare questa frase? Se la risposta è sì, allora procedi senza esitazione a semplificare. Non spaventarti a togliere parole. Se una parola non aggiunge niente di informativo al testo, allora è meglio toglierla, renderà solo più difficoltosa la lettura.</p>
+</section>
+<section id="utilizzo-di-llm-per-revisione-del-testo" class="level2">
+<h2 class="anchored" data-anchor-id="utilizzo-di-llm-per-revisione-del-testo">Utilizzo di LLM per revisione del testo</h2>
+<p>Usare un LLM (ChatGPT, <a href="https://gemini.google.com">Gemini</a>, <a href="https://claude.ai">Claude</a>, ecc.) per revisionare e migliorare la fluidità del testo è da me accettato (e anche da linee guida di Ateneo). Può essere utile per snellire frasi complesse, correggere errori grammaticali o rendere il testo più scorrevole. È inoltre raccomandato per notare typos o in generale altri errori che possono sfuggire dopo avere letto molte volte un testo (es. una frase lasciata a metà.)</p>
+<p><strong>Non è invece accettabile usare un LLM per definire il contenuto</strong>: la scaletta, gli argomenti da trattare, le inferenze e le conclusioni devono venire da te (vedi la sezione precedente sull’utilizzo degli LLM per la ricerca).</p>
+<p>Alcuni avvertimenti pratici:</p>
+<ul>
+<li><strong>Rileggi sempre il testo revisionato.</strong> Gli LLM tendono a introdurre uno stile artificioso e ripetitivo, che un lettore esperto riconosce facilmente. Un testo che suona «scritto da un’AI» penalizza la valutazione della tesi.</li>
+<li><strong>Attenzione ai segnali tipici dello stile LLM</strong>: uso frequente dell’em-dash (—) al posto della virgola o del punto e virgola, strutture del tipo «non solo… ma anche…», frasi che iniziano con «È importante sottolineare che», toni eccessivamente enfatici o troppo equilibrati. Se noti queste caratteristiche nel testo revisionato, riscrivile con parole tue e correggi secondo i tuoi gusti.</li>
+</ul>
+</section>
+<section id="inserire-citazioni-e-bibliografia-nella-tesi" class="level2">
+<h2 class="anchored" data-anchor-id="inserire-citazioni-e-bibliografia-nella-tesi">Inserire citazioni e bibliografia nella tesi</h2>
+<p>Le citazioni vanno inserite idealmente dopo ogni affermazione che non sia un’opinione oppure un’ipotesi o un’iferenza. Per esempio, la frase “Lo stroke è una delle principali cause di disabilità nell’età adulta”, dovrebbe essere accompagnata da una citazione a supporto.</p>
+</section>
+<section id="figure-e-tabelle" class="level2">
+<h2 class="anchored" data-anchor-id="figure-e-tabelle">Figure e tabelle</h2>
+<p>Figure e tabelle non si commentano da sole: ogni figura e ogni tabella deve essere <strong>citata nel testo</strong> (es. «come mostrato in Figura 1»). La didascalia deve essere esaustiva: il lettore deve capire cosa mostra la figura senza dover leggere il testo circostante.</p>
+<p>Usare una <strong>figura</strong> quando si vuole mostrare un andamento, una distribuzione o un confronto visivo. Usare una <strong>tabella</strong> quando i valori esatti sono importanti o quando ci sono molti dati da confrontare.</p>
+</section>
+<section id="numeri-e-statistiche-nel-testo" class="level2">
+<h2 class="anchored" data-anchor-id="numeri-e-statistiche-nel-testo">Numeri e statistiche nel testo</h2>
+<p>Quando si riportano risultati statistici, includere sempre il valore del test, i gradi di libertà e il p-value. Ad esempio:</p>
+<blockquote class="blockquote">
+<p><em>La TMS ha rallentato significativamente i tempi di reazione (t(28) = 3.4, p = .002).</em></p>
+</blockquote>
+<p>Usare un numero fisso di cifre decimali in modo coerente. Per convenzione, i valori di p si riportano con tre cifre decimali (es. p = .034), tranne quando sono molto piccoli (es. p &lt; .001).</p>
+<p>I numeri da uno a nove si scrivono in lettere; da 10 in poi si usano le cifre. Fanno eccezione i valori statistici e le misure, che si scrivono sempre in cifre.</p>
+</section>
+<section id="la-formattazione" class="level2">
+<h2 class="anchored" data-anchor-id="la-formattazione">La formattazione</h2>
+<p>Ogni ateneo ha le proprie norme per la formattazione della tesi (font, margini, interlinea, frontespizio). Verificare le indicazioni della propria segreteria studenti <strong>prima</strong> di iniziare a scrivere, per non dover riformattare tutto alla fine.</p>
+<p>Se non ci sono indicazioni specifiche, una formattazione standard è: font serif 12pt (es. Times New Roman), interlinea 1.5, margini di 2.5 cm.</p>
+</section>
+<section id="come-lavorare-col-relatore" class="level2">
+<h2 class="anchored" data-anchor-id="come-lavorare-col-relatore">Come lavorare col relatore</h2>
+<p>Inviare al relatore bozze troppo brevi o incomplete è spesso controproducente. Come regola pratica:</p>
+<ul>
+<li>Per ricevere feedback sullo <strong>stile</strong> (tono, chiarezza, forma delle frasi), è sufficiente inviare almeno 2-3 paragrafi ben sviluppati.</li>
+<li>Per ricevere feedback sul <strong>flow</strong> (struttura logica, coerenza tra le parti, completezza), è necessario inviare almeno un capitolo completo.</li>
+</ul>
+<p>Tenere presente che i tempi di risposta del relatore possono variare. Pianificare di conseguenza, inviando le bozze con anticipo rispetto alle scadenze.</p>
+</section>
+</section>
+<section id="plagio-e-originalità" class="level1">
+<h1>Plagio e originalità</h1>
+<p>Il plagio è l’utilizzo di testo, idee o dati altrui senza la dovuta attribuzione. In ambito accademico è una violazione grave. Non si limita alla copia letterale: anche <strong>parafrasare senza citare</strong> la fonte è plagio.</p>
+<p>La regola pratica è semplice: ogni affermazione che non sia frutto di ragionamento diretto o conclusione dello studio deve avere una citazione. In caso di dubbio, cita.</p>
+<p>Attenzione anche all’<strong>auto-plagio</strong>: se stai rielaborando testo che hai già consegnato (es. una relazione), è bene dichiararlo.</p>
+<p>Molti atenei utilizzano software antiplagio (es. <a href="https://www.turnitin.com">Turnitin</a>) per controllare le tesi prima della discussione. Un tasso di similarità alto non indica necessariamente plagio (dipende da come sono gestite le citazioni), ma è meglio non scoprirlo all’ultimo momento.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiato!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiato!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
