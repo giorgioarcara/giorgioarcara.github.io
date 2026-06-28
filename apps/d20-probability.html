@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>d20 Roll-Under Probability</title>
+<style>
+  :root{
+    --bg:#0f1117; --card:#171a23; --fg:#e6e6e6; --muted:#9aa0ac;
+    --accent:#7c5cff; --accent2:#22d3ee; --line:#2a2e3a;
+    --boon:#22d3ee; --bane:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  .d20app{
+    background:var(--bg); color:var(--fg);
+    font-family:'Inter','Segoe UI',system-ui,sans-serif;
+    max-width:880px; margin:0 auto; padding:1.5rem 1rem;
+  }
+  .d20app h1{font-weight:700;letter-spacing:.5px;font-size:1.5rem;margin:0 0 1.2rem}
+  .d20app .card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:1.3rem 1.5rem; margin-bottom:1.1rem;
+    box-shadow:0 8px 30px rgba(0,0,0,.35);
+  }
+  .d20app .controls{display:flex;gap:2rem;flex-wrap:wrap}
+  .d20app .controls>div{flex:1 1 240px}
+  .d20app label{color:var(--muted);font-size:.78rem;font-weight:600;
+    text-transform:uppercase;letter-spacing:.4px;display:block;margin-bottom:.45rem}
+  .d20app input[type=number]{
+    background:#0f1117;color:var(--fg);border:1px solid var(--line);
+    border-radius:8px;padding:.55rem .7rem;width:100%;font-size:1rem
+  }
+  .d20app .rangerow{display:flex;align-items:center;gap:.8rem}
+  .d20app input[type=range]{flex:1;accent-color:var(--accent);height:4px}
+  .d20app .rangeval{min-width:2.2rem;text-align:right;font-weight:700;color:var(--accent2)}
+  /* segmented mode toggle */
+  .d20app .seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;width:max-content}
+  .d20app .seg input{display:none}
+  .d20app .seg label{
+    margin:0;padding:.55rem 1.1rem;cursor:pointer;color:var(--muted);
+    font-size:.8rem;letter-spacing:.4px;transition:.15s;display:flex;flex-direction:column;gap:.15rem
+  }
+  .d20app .seg label span{font-size:.66rem;text-transform:none;letter-spacing:0;opacity:.7}
+  .d20app .seg input#mBoon:checked + label{background:rgba(34,211,238,.16);color:var(--boon)}
+  .d20app .seg input#mBane:checked + label{background:rgba(255,107,107,.16);color:var(--bane)}
+  .d20app .problabel{color:var(--muted);font-size:.78rem;text-transform:uppercase;
+    letter-spacing:.5px;margin-bottom:.35rem}
+  .d20app .bigprob{
+    font-size:3.2rem;font-weight:700;line-height:1.1;
+    background:linear-gradient(90deg,var(--accent),var(--g2,var(--accent2)));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .d20app .detail{color:var(--muted);margin-top:.6rem;font-size:.9rem}
+  .d20app canvas{width:100%;height:auto;display:block}
+</style>
+</head>
+<body>
+<div class="d20app">
+  <h1>🎲 d20 Roll-Under Probability</h1>
+
+  <div class="card">
+    <div class="controls">
+      <div>
+        <label for="nDice">Number of d20s</label>
+        <input type="number" id="nDice" value="1" min="1" max="50" step="1">
+      </div>
+      <div>
+        <label for="target">Target (roll ≤ this)</label>
+        <div class="rangerow">
+          <input type="range" id="target" value="10" min="1" max="20" step="1">
+          <span class="rangeval" id="targetVal">10</span>
+        </div>
+      </div>
+      <div>
+        <label>Roll mode</label>
+        <div class="seg">
+          <input type="radio" name="mode" id="mBoon" value="boon" checked>
+          <label for="mBoon">Boons<span>pick lowest</span></label>
+          <input type="radio" name="mode" id="mBane" value="bane">
+          <label for="mBane">Banes<span>pick highest</span></label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="problabel" id="probLabel">P(success)</div>
+    <div class="bigprob" id="prob">—</div>
+    <div class="detail" id="detail"></div>
+  </div>
+
+  <div class="card">
+    <div class="problabel">Probability vs. number of dice</div>
+    <canvas id="chart" width="820" height="320"></canvas>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Boons: keep LOWEST die -> success if at least one die <= target
+  //        P = 1 - ((20 - target)/20)^n
+  // Banes: keep HIGHEST die -> success only if ALL dice <= target
+  //        P = (target/20)^n
+  function pSuccess(n, target, mode){
+    if(mode === 'bane') return Math.pow(target / 20, n);
+    return 1 - Math.pow((20 - target) / 20, n);
+  }
+
+  const elN     = document.getElementById('nDice');
+  const elT     = document.getElementById('target');
+  const elTVal  = document.getElementById('targetVal');
+  const elProb  = document.getElementById('prob');
+  const elLabel = document.getElementById('probLabel');
+  const elDetail= document.getElementById('detail');
+  const canvas  = document.getElementById('chart');
+  const ctx     = canvas.getContext('2d');
+  const modeEls = document.getElementsByName('mode');
+
+  const COLORS = {
+    boon:{curve:'#22d3ee', g2:'#22d3ee'},
+    bane:{curve:'#ff6b6b', g2:'#ff6b6b'},
+    line:'#2a2e3a', muted:'#b8b8b8', base:'#7c5cff'
+  };
+
+  function getMode(){
+    for(const el of modeEls) if(el.checked) return el.value;
+    return 'boon';
+  }
+  function clampDice(){
+    let n = parseInt(elN.value, 10);
+    if(isNaN(n) || n < 1) n = 1;
+    if(n > 50) n = 50;
+    return n;
+  }
+
+  function render(){
+    const n = clampDice();
+    const t = parseInt(elT.value, 10);
+    const mode = getMode();
+    elTVal.textContent = t;
+
+    const p = pSuccess(n, t, mode);
+    elProb.textContent = (100 * p).toFixed(2) + '%';
+
+    elLabel.textContent = mode === 'bane'
+      ? 'P(highest die ≤ target) — all must succeed'
+      : 'P(lowest die ≤ target) — at least one succeeds';
+
+    const oddsTxt = p > 0 ? '1 in ' + (1 / p).toFixed(2) : 'impossible';
+    elDetail.textContent =
+      n + ' d20  ·  ' + (mode === 'bane' ? 'Banes (highest)' : 'Boons (lowest)') +
+      '  ·  single-die chance ' + (100 * t / 20).toFixed(1) + '%  ·  odds ' + oddsTxt;
+
+    // gradient end color follows the mode
+    document.querySelector('.d20app').style.setProperty('--g2', COLORS[mode].g2);
+
+    drawChart(n, t, mode);
+  }
+
+  function drawChart(nSel, t, mode){
+    const cssW = canvas.clientWidth || 820;
+    const cssH = 320;
+    const dpr  = window.devicePixelRatio || 1;
+    canvas.width  = cssW * dpr;
+    canvas.height = cssH * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const W = cssW, H = cssH;
+    const padL = 48, padR = 16, padT = 12, padB = 34;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const nMax = Math.max(nSel + 4, 10);
+    const x = i => padL + (plotW * (i - 1) / (nMax - 1));
+    const y = p => padT + plotH * (1 - p);
+    const curveCol = COLORS[mode].curve;
+
+    ctx.clearRect(0, 0, W, H);
+
+    // grid + y labels
+    ctx.strokeStyle = COLORS.line; ctx.fillStyle = COLORS.muted;
+    ctx.font = '12px Inter, sans-serif'; ctx.textBaseline = 'middle';
+    for(let g = 0; g <= 1.0001; g += 0.25){
+      const yy = y(g);
+      ctx.beginPath(); ctx.moveTo(padL, yy); ctx.lineTo(W - padR, yy); ctx.stroke();
+      ctx.textAlign = 'right';
+      ctx.fillText((g * 100).toFixed(0) + '%', padL - 8, yy);
+    }
+    // x labels
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    const step = nMax > 16 ? 2 : 1;
+    for(let i = 1; i <= nMax; i += step) ctx.fillText(i, x(i), H - padB + 8);
+
+    // curve
+    ctx.strokeStyle = curveCol; ctx.lineWidth = 3;
+    ctx.beginPath();
+    for(let i = 1; i <= nMax; i++){
+      const p = pSuccess(i, t, mode);
+      i === 1 ? ctx.moveTo(x(i), y(p)) : ctx.lineTo(x(i), y(p));
+    }
+    ctx.stroke();
+
+    // points
+    ctx.fillStyle = curveCol;
+    for(let i = 1; i <= nMax; i++){
+      const p = pSuccess(i, t, mode);
+      ctx.beginPath(); ctx.arc(x(i), y(p), 3.5, 0, 2 * Math.PI); ctx.fill();
+    }
+
+    // highlight selection
+    const pSel = pSuccess(nSel, t, mode);
+    ctx.strokeStyle = COLORS.base; ctx.lineWidth = 2;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath(); ctx.moveTo(x(nSel), y(0)); ctx.lineTo(x(nSel), y(pSel)); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = COLORS.base;
+    ctx.beginPath(); ctx.arc(x(nSel), y(pSel), 6, 0, 2 * Math.PI); ctx.fill();
+  }
+
+  elN.addEventListener('input', render);
+  elT.addEventListener('input', render);
+  for(const el of modeEls) el.addEventListener('change', render);
+  window.addEventListener('resize', render);
+  render();
+})();
+</script>
+</body>
+</html>
