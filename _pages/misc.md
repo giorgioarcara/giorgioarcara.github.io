@@ -20,5 +20,5 @@ On my (little) spare time I write on [this blog](https://psyresblog.wordpress.co
 
 A practical guide on how to write a thesis, available in Italian and English:
 
-- [Guida pratica per scrivere una tesi di laurea (Italian)](/files/thesis-guide/guida-pratica-tesi-laurea.html)
-- [Practical guide for writing a thesis (English)](/files/thesis-guide/practical-guide-thesis-writing.html)
+- [Guida pratica per scrivere una tesi di laurea (Italian)](/files/thesis-guide/guida-pratica-tesi-laurea.html) _versione 06-Sett-2026_
+- [Practical guide for writing a thesis (English)](/files/thesis-guide/practical-guide-thesis-writing.html) _version 06-Sept-2026_
