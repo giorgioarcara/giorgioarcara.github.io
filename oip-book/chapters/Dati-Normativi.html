@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Dati normativi, deficit e peggioramento – Oltre i punteggi</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/Bibliografia.html" rel="next">
+<link href="../chapters/Validita-Affidabilita.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-8ef56b68f8fa1e9d2ba328e99e439f80.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e22fbe6e69edb8577f7b7bd0719516f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b492d3a1716d8c39e5bc03f6ebc57359.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e22fbe6e69edb8577f7b7bd0719516f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nessun risultato",
+    "search-matching-documents-text": "documenti trovati",
+    "search-copy-link-title": "Copiare il link nella ricerca",
+    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
+    "search-more-match-text": "ci sono altri risultati in questo documento",
+    "search-more-matches-text": "ulteriori risultati in questo documento",
+    "search-clear-button-title": "Pulire",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancellare",
+    "search-submit-button-title": "Inviare",
+    "search-label": "Ricerca"
+  }
+}</script>
+
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../html.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/Dati-Normativi.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Dati normativi, deficit e peggioramento</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Oltre i punteggi</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <div class="dropdown">
+      <a href="" title="Scarica" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Scarica"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/releases/latest/download/Oltre-i-punteggi.pdf">
+            Scarica PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/releases/latest/download/Oltre-i-punteggi.epub">
+            Scarica ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+    <a href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Share" id="quarto-navigation-tool-dropdown-1" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Share"><i class="bi bi-share"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-1">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://twitter.com/intent/tweet?url=|url|">
+              <i class="bi bi-twitter pe-1"></i>
+            Twitter
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://www.facebook.com/sharer/sharer.php?u=|url|">
+              <i class="bi bi-facebook pe-1"></i>
+            Facebook
+            </a>
+          </li>
+      </ul>
+    </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Attiva/disattiva la modalità oscura"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Ricerca"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Premesse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Introduzione.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduzione</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Misurazione.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Misurazione e test in neuropsicologia clinica</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Validita-Affidabilita.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Validità e affidabilità</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Dati-Normativi.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Dati normativi, deficit e peggioramento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Bibliografia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bibliografia</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Temp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lavoro in fase di sviluppo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendici</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Appendici/note-redazione.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A1. Note di redazione</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Appendici/registro-aggiornamenti.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A2. Registro aggiornamenti</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Appendici/definizioni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A3. Glossario</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/Appendici/ringraziamenti-pers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ringraziamenti personali</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Indice</h2>
+   
+  <ul>
+  <li><a href="#introduzione-al-significato-dei-dati-normativi" id="toc-introduzione-al-significato-dei-dati-normativi" class="nav-link active" data-scroll-target="#introduzione-al-significato-dei-dati-normativi"><span class="header-section-number">3.1</span> Introduzione al significato dei dati normativi</a></li>
+  <li><a href="#tante-definizioni" id="toc-tante-definizioni" class="nav-link" data-scroll-target="#tante-definizioni"><span class="header-section-number">3.2</span> Tante definizioni</a></li>
+  <li><a href="#dal-punteggio-grezzo-allinterpretazione-in-breve" id="toc-dal-punteggio-grezzo-allinterpretazione-in-breve" class="nav-link" data-scroll-target="#dal-punteggio-grezzo-allinterpretazione-in-breve"><span class="header-section-number">3.3</span> Dal punteggio grezzo all’interpretazione, in breve</a></li>
+  <li><a href="#dati-normativi" id="toc-dati-normativi" class="nav-link" data-scroll-target="#dati-normativi"><span class="header-section-number">3.4</span> Dati normativi</a>
+  <ul class="collapse">
+  <li><a href="#raccolta-dei-dati-normativi" id="toc-raccolta-dei-dati-normativi" class="nav-link" data-scroll-target="#raccolta-dei-dati-normativi"><span class="header-section-number">3.4.1</span> Raccolta dei dati normativi</a></li>
+  <li><a href="#perché-usiamo-i-dati-normativi-per-definire-i-deficit" id="toc-perché-usiamo-i-dati-normativi-per-definire-i-deficit" class="nav-link" data-scroll-target="#perché-usiamo-i-dati-normativi-per-definire-i-deficit"><span class="header-section-number">3.4.2</span> Perché usiamo i dati normativi per definire i deficit?</a></li>
+  </ul></li>
+  <li><a href="#deficit-peggioramenti" id="toc-deficit-peggioramenti" class="nav-link" data-scroll-target="#deficit-peggioramenti"><span class="header-section-number">3.5</span> Deficit e peggioramento</a>
+  <ul class="collapse">
+  <li><a href="#deficit-approfondimento-ed-esempi" id="toc-deficit-approfondimento-ed-esempi" class="nav-link" data-scroll-target="#deficit-approfondimento-ed-esempi"><span class="header-section-number">3.5.1</span> Deficit: approfondimento ed esempi</a></li>
+  <li><a href="#peggioramento-approfondimento-ed-esempi" id="toc-peggioramento-approfondimento-ed-esempi" class="nav-link" data-scroll-target="#peggioramento-approfondimento-ed-esempi"><span class="header-section-number">3.5.2</span> Peggioramento: approfondimento ed esempi</a></li>
+  <li><a href="#relazione-tra-deficit-e-peggioramento" id="toc-relazione-tra-deficit-e-peggioramento" class="nav-link" data-scroll-target="#relazione-tra-deficit-e-peggioramento"><span class="header-section-number">3.5.3</span> Relazione tra deficit e peggioramento</a></li>
+  <li><a href="#deficit-pegg-evol" id="toc-deficit-pegg-evol" class="nav-link" data-scroll-target="#deficit-pegg-evol"><span class="header-section-number">3.5.4</span> Deficit e peggioramento nell’età evolutiva</a></li>
+  <li><a href="#confusione-terminologica-letteratura" id="toc-confusione-terminologica-letteratura" class="nav-link" data-scroll-target="#confusione-terminologica-letteratura"><span class="header-section-number">3.5.5</span> Confusione terminologica nella letteratura</a></li>
+  </ul></li>
+  <li><a href="#utilita-pragmatica-soglie" id="toc-utilita-pragmatica-soglie" class="nav-link" data-scroll-target="#utilita-pragmatica-soglie"><span class="header-section-number">3.6</span> L’utilità pragmatica delle soglie</a></li>
+  <li><a href="#scegliere-i-dati-normativi-appropriati" id="toc-scegliere-i-dati-normativi-appropriati" class="nav-link" data-scroll-target="#scegliere-i-dati-normativi-appropriati"><span class="header-section-number">3.7</span> Scegliere i dati normativi appropriati</a>
+  <ul class="collapse">
+  <li><a href="#dati-normativi-appropriati-per-deficit" id="toc-dati-normativi-appropriati-per-deficit" class="nav-link" data-scroll-target="#dati-normativi-appropriati-per-deficit"><span class="header-section-number">3.7.1</span> Dati normativi appropriati per deficit</a></li>
+  <li><a href="#dati-normativi-appropriati-per-peggioramento" id="toc-dati-normativi-appropriati-per-peggioramento" class="nav-link" data-scroll-target="#dati-normativi-appropriati-per-peggioramento"><span class="header-section-number">3.7.2</span> Dati normativi appropriati per peggioramento</a></li>
+  </ul></li>
+  <li><a href="#inferenze-dati-normativi" id="toc-inferenze-dati-normativi" class="nav-link" data-scroll-target="#inferenze-dati-normativi"><span class="header-section-number">3.8</span> Inferenze a partire dal confronto con dati normativi</a>
+  <ul class="collapse">
+  <li><a href="#inferire-un-deficit" id="toc-inferire-un-deficit" class="nav-link" data-scroll-target="#inferire-un-deficit"><span class="header-section-number">3.8.1</span> Inferire un deficit</a></li>
+  <li><a href="#inferire-un-peggioramento" id="toc-inferire-un-peggioramento" class="nav-link" data-scroll-target="#inferire-un-peggioramento"><span class="header-section-number">3.8.2</span> Inferire un peggioramento</a></li>
+  </ul></li>
+  <li><a href="#riassunto-intermedio" id="toc-riassunto-intermedio" class="nav-link" data-scroll-target="#riassunto-intermedio"><span class="header-section-number">3.9</span> Riassunto intermedio</a></li>
+  <li><a href="#metodi-statistici-base-per-i-dati-normativi" id="toc-metodi-statistici-base-per-i-dati-normativi" class="nav-link" data-scroll-target="#metodi-statistici-base-per-i-dati-normativi"><span class="header-section-number">3.10</span> Metodi statistici base per i dati normativi</a>
+  <ul class="collapse">
+  <li><a href="#percentili" id="toc-percentili" class="nav-link" data-scroll-target="#percentili"><span class="header-section-number">3.10.1</span> Percentili</a></li>
+  <li><a href="#z-score" id="toc-z-score" class="nav-link" data-scroll-target="#z-score"><span class="header-section-number">3.10.2</span> Z-score</a></li>
+  <li><a href="#percentili-non-parametrici" id="toc-percentili-non-parametrici" class="nav-link" data-scroll-target="#percentili-non-parametrici"><span class="header-section-number">3.10.3</span> Percentili non parametrici</a></li>
+  <li><a href="#percentili-o-probabilità" id="toc-percentili-o-probabilità" class="nav-link" data-scroll-target="#percentili-o-probabilità"><span class="header-section-number">3.10.4</span> Percentili o probabilità?</a></li>
+  <li><a href="#altri-metodi-statistici-per-i-dati-normativi" id="toc-altri-metodi-statistici-per-i-dati-normativi" class="nav-link" data-scroll-target="#altri-metodi-statistici-per-i-dati-normativi"><span class="header-section-number">3.10.5</span> Altri metodi statistici per i dati normativi</a></li>
+  <li><a href="#dati-normativi-e-rappresentatività" id="toc-dati-normativi-e-rappresentatività" class="nav-link" data-scroll-target="#dati-normativi-e-rappresentatività"><span class="header-section-number">3.10.6</span> Dati normativi e rappresentatività</a></li>
+  </ul></li>
+  <li><a href="#metodi-di-regressione-per-i-dati-normativi" id="toc-metodi-di-regressione-per-i-dati-normativi" class="nav-link" data-scroll-target="#metodi-di-regressione-per-i-dati-normativi"><span class="header-section-number">3.11</span> Metodi di regressione per i dati normativi</a>
+  <ul class="collapse">
+  <li><a href="#z-scores-su-residui-di-un-modello" id="toc-z-scores-su-residui-di-un-modello" class="nav-link" data-scroll-target="#z-scores-su-residui-di-un-modello"><span class="header-section-number">3.11.1</span> Z-scores su residui di un modello</a></li>
+  <li><a href="#i-punteggi-equivalenti" id="toc-i-punteggi-equivalenti" class="nav-link" data-scroll-target="#i-punteggi-equivalenti"><span class="header-section-number">3.11.2</span> I Punteggi Equivalenti</a></li>
+  <li><a href="#il-metodo-di-crawford-garthwaite" id="toc-il-metodo-di-crawford-garthwaite" class="nav-link" data-scroll-target="#il-metodo-di-crawford-garthwaite"><span class="header-section-number">3.11.3</span> Il metodo di Crawford &amp; Garthwaite</a></li>
+  </ul></li>
+  <li><a href="#nella-pratica-clinica-come-comportarsi-quando-ci-sono-più-norme-a-disposizione" id="toc-nella-pratica-clinica-come-comportarsi-quando-ci-sono-più-norme-a-disposizione" class="nav-link" data-scroll-target="#nella-pratica-clinica-come-comportarsi-quando-ci-sono-più-norme-a-disposizione"><span class="header-section-number">3.12</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: come comportarsi quando ci sono più norme a disposizione?</a></li>
+  <li><a href="#nella-pratica-clinica-confondere-peggioramento-vs-deficit." id="toc-nella-pratica-clinica-confondere-peggioramento-vs-deficit." class="nav-link" data-scroll-target="#nella-pratica-clinica-confondere-peggioramento-vs-deficit."><span class="header-section-number">3.13</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: confondere peggioramento vs deficit.</a></li>
+  <li><a href="#nella-pratica-clinica-interpretare-un-risultato-tra-due-fasce-di-età-o-scolarità." id="toc-nella-pratica-clinica-interpretare-un-risultato-tra-due-fasce-di-età-o-scolarità." class="nav-link" data-scroll-target="#nella-pratica-clinica-interpretare-un-risultato-tra-due-fasce-di-età-o-scolarità."><span class="header-section-number">3.14</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: interpretare un risultato tra due fasce di età o scolarità.</a></li>
+  <li><a href="#nella-pratica-clinica-abbracciare-le-inevitabili-approssimazioni" id="toc-nella-pratica-clinica-abbracciare-le-inevitabili-approssimazioni" class="nav-link" data-scroll-target="#nella-pratica-clinica-abbracciare-le-inevitabili-approssimazioni"><span class="header-section-number">3.15</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: abbracciare le inevitabili approssimazioni</a></li>
+  <li><a href="#focus-quanto-simili-devono-essere-gli-individui-del-mio-campione-normativo-il-paradosso-della-similitudine." id="toc-focus-quanto-simili-devono-essere-gli-individui-del-mio-campione-normativo-il-paradosso-della-similitudine." class="nav-link" data-scroll-target="#focus-quanto-simili-devono-essere-gli-individui-del-mio-campione-normativo-il-paradosso-della-similitudine."><span class="header-section-number">3.16</span> <img src="../Figures/target.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Focus: quanto simili devono essere gli individui del mio campione normativo? Il paradosso della similitudine.</a></li>
+  <li><a href="#focus-diversi-concetti-di-normalità" id="toc-focus-diversi-concetti-di-normalità" class="nav-link" data-scroll-target="#focus-diversi-concetti-di-normalità"><span class="header-section-number">3.17</span> <img src="../Figures/target.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Focus: diversi concetti di normalità</a>
+  <ul class="collapse">
+  <li><a href="#focus-normalità-o-tipicità" id="toc-focus-normalità-o-tipicità" class="nav-link" data-scroll-target="#focus-normalità-o-tipicità"><span class="header-section-number">3.17.1</span> Focus: normalità o tipicità?</a></li>
+  <li><a href="#focus-meglio-un-campione-numeroso-o-un-campione-simile-a-chi-vogliamo-valutare" id="toc-focus-meglio-un-campione-numeroso-o-un-campione-simile-a-chi-vogliamo-valutare" class="nav-link" data-scroll-target="#focus-meglio-un-campione-numeroso-o-un-campione-simile-a-chi-vogliamo-valutare"><span class="header-section-number">3.17.2</span> Focus: meglio un campione numeroso o un campione simile a chi vogliamo valutare?</a></li>
+  <li><a href="#errori-comuni-utilizzare-i-punti-z-indiscriminatamente" id="toc-errori-comuni-utilizzare-i-punti-z-indiscriminatamente" class="nav-link" data-scroll-target="#errori-comuni-utilizzare-i-punti-z-indiscriminatamente"><span class="header-section-number">3.17.3</span> Errori comuni: utilizzare i punti-z indiscriminatamente</a></li>
+  <li><a href="#errori-comuni-interpretazione-dei-punteggi-sotto-soglia-come-segno-di-un-deficit." id="toc-errori-comuni-interpretazione-dei-punteggi-sotto-soglia-come-segno-di-un-deficit." class="nav-link" data-scroll-target="#errori-comuni-interpretazione-dei-punteggi-sotto-soglia-come-segno-di-un-deficit."><span class="header-section-number">3.17.4</span> Errori comuni: interpretazione dei punteggi sotto soglia come segno di un deficit.</a></li>
+  <li><a href="#focus-la-soglia-più-corretta-è-al-5" id="toc-focus-la-soglia-più-corretta-è-al-5" class="nav-link" data-scroll-target="#focus-la-soglia-più-corretta-è-al-5"><span class="header-section-number">3.17.5</span> Focus: la soglia più corretta è al 5%?</a></li>
+  <li><a href="#focus-normalità-nella-neuropsicologia-delladulto-e-delletà-evolutiva" id="toc-focus-normalità-nella-neuropsicologia-delladulto-e-delletà-evolutiva" class="nav-link" data-scroll-target="#focus-normalità-nella-neuropsicologia-delladulto-e-delletà-evolutiva"><span class="header-section-number">3.17.6</span> Focus: normalità nella neuropsicologia dell’adulto e dell’età evolutiva</a></li>
+  <li><a href="#focus-selezionare-i-partecipanti-per-i-dati-normativi" id="toc-focus-selezionare-i-partecipanti-per-i-dati-normativi" class="nav-link" data-scroll-target="#focus-selezionare-i-partecipanti-per-i-dati-normativi"><span class="header-section-number">3.17.7</span> Focus: selezionare i partecipanti per i dati normativi</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/issues/new" class="toc-action"><i class="bi bi-github"></i>Segnala un problema</a></li><li><a href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/edit/main/chapters/Dati-Normativi.qmd" class="toc-action"><i class="bi empty"></i>Modifica questa pagina</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Dati normativi, deficit e peggioramento</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>NOTA: Questa è una versione preliminare di questo capitolo, che potrebbe anche andare incontro a revisioni sostanziali</em>.</p>
+<section id="introduzione-al-significato-dei-dati-normativi" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="introduzione-al-significato-dei-dati-normativi"><span class="header-section-number">3.1</span> Introduzione al significato dei dati normativi</h2>
+<div class="domanda">
+<p>Che informazioni cliniche ci fornisce, da solo, il punteggio ad un test neuropsicologico?</p>
+</div>
+<p>Se consideriamo la quasi totalità di test neuropsicologici<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>, la risposta alla domanda è: molto poche. Il punteggio “grezzo” al test, cioè il punteggio che si ottiene dopo avere semplicemente trasformato i punteggi ai singoli item in un punteggio totale, raramente è in sé informativo.</p>
+<p>Proviamo a pensare ad un test in cui il punteggio ottenibile vada da 0 a 30 (come i comuni MMSE o MoCA). Cosa ci dice se il punteggio ottenuto è 20? È un punteggio da considerare alto o basso?</p>
+<p>Nel corso di questo capitolo discuteremo il modo in cui si cerca, da un punto di vista metodologico, di rispondere ad uno degli scopi più comuni di una valutazione neuropsicologica, cioè quello di identificare la presenza di possibili alterazioni nel funzionamento cognitivo (che in seguito classificheremo come <em>deficit</em> o <em>peggioramenti</em>). Per farlo somministriamo test che ci aiutino a capire se ci sono effettivamente queste alterazioni. Un punteggio <em>in sé</em> può segnalarlo? Certamente no, un punteggio pari a 20 - in un ipotetico test in cui i punteggi possibili vanno da 0 a 30 - potrebbe essere basso o alto, a seconda della difficoltà del test. La difficoltà del test può essere stimata a partire dalla prestazione di altre persone, che fungano da gruppo di riferimento. Se la maggior parte delle persone ottengono punteggi molto alti ad un test (ad esempio, quasi tutti sopra il 25), allora un punteggio pari a 20/30 potrebbe essere molto basso e quindi segno di quella che abbiamo per ora chiamata come “alterazione” nel funzionamento cognitivo. Se invece in media le persone ottengono un punteggio tra 15 e 16 e quasi nessuno un punteggio superiore a 18, un punteggio pari a 20/30 potrebbe essere invece un punteggio straordinariamente alto.</p>
+<p>La <a href="#fig-punteggio-20" class="quarto-xref">Figura&nbsp;<span>3.1</span></a> illustra questo concetto con due gruppi di riferimento simulati: nel primo (a sinistra) quasi tutte le persone ottengono punteggi alti, e un punteggio di 20 cade nella coda bassa della distribuzione; nel secondo (a destra) la maggior parte delle persone si colloca intorno a 15, e lo stesso punteggio di 20 cade nella coda alta. Lo stesso valore numerico, a seconda del gruppo di riferimento, segnala quindi una prestazione straordinariamente bassa oppure straordinariamente alta.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-punteggio-20" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-punteggio-20-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-punteggio-20-1.png" style="height:250.0%" width="1800" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-punteggio-20-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.1: Lo stesso punteggio (20) con due significati molto diversi, a seconda della distribuzione dei punteggi nel gruppo di riferimento (dati simulati). A sinistra, un test in cui la maggior parte delle persone ottiene punteggi relativamente alti: 20 cade nella coda bassa della distribuzione. A destra, un test in cui in media i punteggi sono intorno a 15 e pochi ottengono un punteggio superiore a 18: lo stesso punteggio di 20 sarebbe considerato molto alto.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Nell’esperienza di psicologhe e psicologi questa è una esperienza comune se si pensa agli esami universitari. Nonostante la scala sia sempre la stessa (con un massimo di 30 e lode), il significato del punteggio può essere molto variabile. Un voto di 25 può essere molto alto per alcuni esami, mentre molto basso per altri, a seconda della difficoltà dell’esame.</p>
+<p>Capire se dobbiamo considerare un punteggio come particolarmente alto o basso rispetto a un gruppo di riferimento è spesso solo un punto di partenza. In alcuni casi, infatti, non solo vogliamo sapere come considerare il punteggio ottenuto, ma anche se questo punteggio potrebbe essere sintomo di qualcosa che non va, come il potenziale sintomo di una malattia neurodegenerativa o la conseguenza di un evento acuto (come un ictus). Come vedremo, questo richiede una serie di assunzioni aggiuntive ed esistono più approcci per rispondere a questa domanda.</p>
+<p>Nel corso di questo capitolo verranno affrontati in dettaglio tutti gli aspetti che sono stati anticipati in questa introduzione, partendo da un approfondimento sul perché utilizziamo quello che finora è stato chiamato “gruppo di riferimento” e che presto chiameremo <em>dati normativi</em>. Spiegheremo poi gli ulteriori passaggi che vengono fatti nell’utilizzare il confronto con questi dati, che ci porterà a delle trasformazioni e, il più delle volte, a delle classificazioni in categorie.</p>
+<p>Il confronto con i dati normativi è un aspetto fondamentale della neuropsicologia clinica, spesso considerato il più importante tra quelli di natura psicometrica e statistica. Per questa ragione, l’argomento sarà affrontato gradualmente: dapprima da una prospettiva generale e poi, nei paragrafi successivi, con un livello di dettaglio crescente.</p>
+</section>
+<section id="tante-definizioni" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="tante-definizioni"><span class="header-section-number">3.2</span> Tante definizioni</h2>
+<p>Nel corso di questo capitolo, saranno fornite numerose definizioni e saranno introdotti nuovi termini, che saranno necessari per affrontare gli argomenti.</p>
+<p>A differenza di quanto però abbiamo visto nel precedente capitolo, in cui la letteratura della Teoria Classica dei Test ci ha fornito coordinate precise e definizioni spesso piuttosto condivise, per gli argomenti di questo capitolo (dati normativi, soglie e classificazioni), la letteratura non è così uniforme e anzi, in certi casi ho ritenuto necessario introdurre dei termini e dare loro dei significati ben precisi.</p>
+<p>Cercherò il più possibile di chiarire quando il significato di un certo termine è quantomeno in parte condiviso (es. <em>dati normativi</em>) o quando è stato specificamente introdotto in questo libro per superare delle ambiguità terminologiche presenti (es. la distinzione esplicita tra <em>deficit</em> e <em>peggioramento</em>).</p>
+<p>Uno dei punti cardine di questo libro è infatti l’importanza dell’utilizzo di termini con un significato chiaro e l’impatto di una terminologia vaga nell’influenzare aspetti metodologici, e anche clinici, in neuropsicologia e questo sarà ampiamente discusso nel Capitolo 11.</p>
+</section>
+<section id="dal-punteggio-grezzo-allinterpretazione-in-breve" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="dal-punteggio-grezzo-allinterpretazione-in-breve"><span class="header-section-number">3.3</span> Dal punteggio grezzo all’interpretazione, in breve</h2>
+<p>Ricordiamo per un attimo uno degli scopi fondamentali della valutazione neuropsicologica: investigare lo stato di integrità del funzionamento cognitivo di un individuo. Una diagnosi neuropsicologica sullo stato cognitivo spesso passa per la valutazione di specifici domini (attenzione, memoria, funzioni esecutive), con lo scopo di indagare se uno o più domini possa avere un funzionamento anomalo. Quello che avviene nella routine clinica è di fatto molto semplice ed è familiare a chi ha mai visto o svolto una valutazione: un punteggio ottenuto da una persona esaminata è confrontato con una soglia e a partire da questo confronto avviene un’interpretazione. Ad esempio, immaginiamo di ottenere un punteggio di 14 al MoCA<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> e che questo punteggio sia al di sotto di un’ipotetica soglia pari a 16 che abbiamo ricavato da un articolo scientifico di riferimento: questo potrebbe indicare un risultato con potenziale rilevanza clinica.</p>
+<!-- inserisci figura qui con Utilizzo dei dati normativi nella pratica clinica -->
+<p>Ciò che si nasconde dietro un’operazione così semplice è però una procedura fatta da una sequenza di passi, ciascuno con una specifica motivazione e con precise assunzioni. Esaminiamoli in sequenza.</p>
+<p>Il problema di partenza è quello descritto in apertura di questo capitolo: abbiamo bisogno di un modo che ci permetta di interpretare un punteggio per identificare prestazioni con possibile rilevanza clinica. Per raggiungere questo scopo, lo confrontiamo con le prestazioni di un <em>gruppo di riferimento</em>. Questo gruppo è, la maggior parte delle volte, composto da persone che assumiamo essere sane o <em>normali</em> da cui il nome, <strong>dati normativi</strong>.</p>
+<p>Avendo una distribuzione dei punteggi ottenuti da normali possiamo infatti individuare dove si colloca la prestazione che vogliamo valutare: questo avviene essenzialmente stimando quante persone ottengono un punteggio uguale o peggiore a quello osservato. Esistono diversi modi per farlo e anche diversi modi per concettualizzare questo problema (stima della percentuale di persone del gruppo di riferimento che ottengono punteggio uguale o peggiore oppure stima della probabilità di ottenere una prestazione uguale o peggiore). I diversi metodi statistici sono affrontati in diversi paragrafi dedicati. <!-- NOTA GIORGIO: aggiungi link corretti ai paragrafi-->.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Riflessione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I dati normativi ci aiutano a <em>classificare</em> una prestazione rispetto ad un gruppo di riferimento, per facilitare l’interpretazione. <!--forse utile parlare di interpretazione di un test e? o che altra definizione --></p>
+</div>
+</div>
+<p>Il confronto con i dati normativi ci aiuta dunque a classificare una prestazione e capire se questa è tra le migliori, tra le peggiori o in generale come si classifica rispetto alle persone sane. Questa classificazione spesso viene espressa trasformando il punteggio originale in una percentuale (es. 10%, 2%). Ad esempio un punteggio grezzo di 20, trasformato in 3% indica che solo il 3% delle persone del gruppo di riferimento hanno un punteggio uguale o inferiore a quello osservato. Questo ci mostra che la prestazione è straordinariamente bassa. Una classificazione del genere non è però sufficiente a fini clinici perché è un valore all’interno di una scala sostanzialmente continua. Quando una prestazione è sufficientemente bassa da poter essere considerata <em>anomala</em> e il potenziale segnale di un problema? Tornando all’esempio sopra, 3% è sufficientemente basso? E il 4%? E il 10%?</p>
+<p>Per risolvere questo problema sono usate, con fini clinico-pragmatici, delle <strong>soglie</strong> o <strong>cut-off</strong>, valori puntuali oltre i quali consideriamo il risultato di rilevanza clinica. La soglia più comune è quella del 5% dei punteggi peggiori dei dati normativi. Avere soglie ci permette di trasformare una variabile continua (percentuale rispetto al gruppo di riferimento), in categorie (es. punteggio “al di sotto della norma”/“nella norma” per usare delle etichette usate di frequente). Questo aspetto sarà affrontato in dettaglio nel paragrafo <a href="#utilita-pragmatica-soglie">L’utilità pragmatica delle soglie</a>.</p>
+<p>In neuropsicologia clinica dello sviluppo, spesso avviene invece una trasformazione prima in un valore percentuale (es. 5% delle prestazioni peggiori) e solo dopo viene confrontata questa con una soglia percentuale. Ad esempio, un punteggio di <span class="math inline">\(16\)</span>, potrebbe indicare un valore che identifica il 3% dei punteggi peggiori, e la soglia potrebbe essere fissata al 5%. In neuropsicologia clinica dell’adulto, la soglia è spesso espressa nella scala del punteggio originale, cosicché sia possibile confrontare direttamente un punteggio grezzo (o un punteggio “corretto” vedi paragrafo correzioni dei punteggi <!--NOTA GIORGIO: qui -->), con il valore che indica una certa percentuale soglia decisa a monte. Se nell’esempio sopra, la soglia o cut-off del 5% fosse <span class="math inline">\(18\)</span>, indicherebbe che ogni punteggio inferiore al 18 è inferiore al 5% dei punteggi peggiori del gruppo di riferimento. Questi due approcci rappresentano però solo consuetudini (e caratteristiche della realtà italiana), ma che portano di fatto a risultati identici.</p>
+<p>Ricapitolando, il passaggio da punteggio grezzo a confronto con soglie può avvenire in due modi equivalenti. Il primo modo è quello di trasformare il punteggio in una certa percentuale, e poi confrontarla eventualmente con una soglia decisa a priori per aiutare l’interpretazione. Il secondo modo comporta confrontare il punteggio grezzo con il valore che corrisponde ad una percentuale soglia nota.</p>
+<div id="fig-due-vie-soglia" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-due-vie-soglia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../Figures/Latex-Fig-Dati-Normativi-Due-Vie/Fig_due-vie-soglia.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-due-vie-soglia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.2: Due modi concettualmente equivalenti per passare da un punteggio grezzo a un’interpretazione basata su una soglia. Nella via 1 (sopra) il punteggio grezzo è prima trasformato in percentile, poi confrontato con una soglia espressa in percentuale. Nella via 2 (sotto) il punteggio grezzo è confrontato direttamente con una soglia espressa nella stessa scala del punteggio originale.
+</figcaption>
+</figure>
+</div>
+<p>Una volta che la prestazione è classificata, possibilmente dopo il confronto con una soglia, rimane da ricavare una possibile interpretazione dei risultati. Quando viene indagato lo stato di una certa funzione cognitiva le possibili domande potrebbero essere identificare la presenza di un <em>deficit</em> (nel senso di un problema funzionale conclamato) oppure di un <em>peggioramento</em> (una diminuzione del livello di funzionamento rispetto ad uno stato precedente). L’importante differenza tra questi due termini è approfondita nel paragrafo <a href="#deficit-peggioramenti">Deficit e peggioramento</a>, mentre la catena di assunzioni nell’interpretare una prestazione come segno di un deficit o di un peggioramento è trattata nel paragrafo <a href="#inferenze-dati-normativi">Inferenze a partire dal confronto con dati normativi</a>.</p>
+<p>Ciascuno dei passi illustrati in questo paragrafo, e le relative assunzioni, sarà affrontato in dettaglio nei prossimi paragrafi.</p>
+</section>
+<section id="dati-normativi" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="dati-normativi"><span class="header-section-number">3.4</span> Dati normativi</h2>
+<p>Il primo concetto che approfondiremo in questo capitolo è proprio quello dei dati normativi.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Dati normativi</strong> I dati normativi sono i dati di un gruppo di riferimento che ci aiutano a definire cosa si può intendere <em>nella norma</em> o meno. In genere consiste in un gruppo di persone considerate <em>sane</em>, in quanto prive di disturbi del neurosviluppo o di altri disturbi psichiatrici o neurologici noti.</p>
+</div>
+</div>
+<p>Abbiamo quindi dato un nome più preciso al nostro gruppo di riferimento introdotto ad inizio capitolo e abbiamo aggiunto un importante dettaglio: il gruppo di riferimento è di persone “sane” e prive di patologie rilevanti.</p>
+<p>Già questa prima definizione apre però una serie di potenziali domande non banali. Cosa si intende esattamente per essere “sani”? Per adesso ci accontentiamo di quanto già detto: definiamo sane, persone prive di patologie rilevanti che possono influenzare performance in test cognitivi. Come vedremo nell’approfondimento nel paragrafo “Focus: normalità nella neuropsicologia dell’adulto e dell’età evolutiva”, non sempre i criteri usati sono gli stessi ed esiste una certa variabilità. La definizione riportata sopra è però comunque una delle più diffuse e certamente una delle più comunemente utilizzate.</p>
+<p>Talvolta nella definizione di “sani” rientra anche la valutazione tramite un test, spesso di screening, come il MMSE (Folstein et al., 1975), il MoCA (Nasreddine et al., 2005). Solo se il punteggio è superiore ad una certa soglia, allora la persona viene considerata <em>sana</em> e inclusa nei dati normativi. L’effetto di includere questo criterio è approfondito nel paragrafo “Focus: selezionare i partecipanti per i dati normativi” <!-- CITAZIONE QUI DI FOCUS: a potresti nello stesso focus citare Robust norming-->.</p>
+<p>Spesso in un articolo, manuale, sono specificati esattamente i criteri di inclusione ed esclusione (come esempio di patologie che erano considerate per esclusione) che sono state utilizzate per definire chi erano i soggetti che abbiamo definito come sani.</p>
+<p>A titolo di esempio si riporta un elenco di criteri da <!-- CITAZIONE Da Por -->.</p>
+<div class="small">
+<ol type="1">
+<li><p>Punteggio corretto ≥ 24 al Mini-Mental State Examination (MMSE; Folstein et al., 1975; Magni et al., 1996; Measso et al., 1993);</p></li>
+<li><p>Assenza, nell’anamnesi neurologica, di lesioni cerebrali o di altri disturbi neurologici, quali ictus, epilessia, trauma cranico, demenza o tumori;</p></li>
+<li><p>Assenza di una storia di disturbi psichiatrici o di abuso di sostanze, inclusi ansia, depressione e abuso di droghe o alcol;</p></li>
+<li><p>Capacità adeguata di comprendere le istruzioni del compito, verificata durante le prove preliminari (ad esempio, i partecipanti dovevano rispondere soltanto dopo la presentazione di tutti gli stimoli, incluso il secondo tono; si veda la sezione «Stimoli»);</p></li>
+<li><p>Capacità adeguata di percepire correttamente e ripetere tutte le sequenze uditive preliminari e gli esempi delle sequenze uditive sperimentali</p></li>
+</ol>
+</div>
+<p>Nell’articolo in questione le persone che soddisfacevano questi criteri tra quelli contattati per partecipare allo studio, sono state incluse nel campione finale di dati normativi.</p>
+<section id="raccolta-dei-dati-normativi" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="raccolta-dei-dati-normativi"><span class="header-section-number">3.4.1</span> Raccolta dei dati normativi</h3>
+<p>Come si passa dai dati normativi ad una trasformazione in percentuali e al confronto con soglie? Il modo più semplice per familiarizzare con questi concetti è immaginare come avviene la raccolta di dati normativi. La <a href="#fig-costruzione-istogramma" class="quarto-xref">Figura&nbsp;<span>3.3</span></a> illustra questo processo passo per passo. Immaginiamo di voler raccogliere i dati normativi di un test, il cui punteggio va da 0 a 7. Identifichiamo dei potenziali candidati sani, facciamo firmare loro un consenso informato, e somministriamo loro il test (un approfondimento di questa fase si trova in Focus: potenziali bias di selezione nei dati normativi <!-- NOTA GIORGIO: amplia qui-->). Per semplificare immaginiamo di pianificare la raccolta di un totale di 20 individui (per approfondimenti si veda anche Focus: quanto numeroso deve essere il mio campione normativo? <!-- NOTA GIORGIO: aggiungi qui riflessioni, probabilmente serve anche citaizone nel test e non solo di Focus -->). Raccogliamo i dati da un primo individuo, che ottiene un punteggio pari a 2. Questa osservazione è rappresentata da un quadratino (vedi <a href="#fig-costruzione-istogramma" class="quarto-xref">Figura&nbsp;<span>3.3</span></a>, pannello <em>a</em>). Aggiungiamo adesso altre due osservazioni, due altri individui ottengono il punteggio di 2 e 5 (pannello <em>b</em>). Notare che nel caso del punteggio 5, c’è già un’osservazione per quel punteggio e la nuova osservazione va impilata con quella già esistente. Aggiungiamo infine altre 17 osservazioni, che ci portano a raggiungere la nostra numerosità obiettivo di venti individui e di ottenere la distribuzione che è riportata nel pannello <em>c</em>. Una volta ottenuta questa distribuzione di dati, è possibile individuare eventualmente una soglia (d), che useremo per facilitare l’interpretazione dei punteggi. Tale soglia è spesso nota come <strong>cut-off di normalità</strong>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>cut-off di normalità</strong> La soglia che divide i possibili punteggi al test da una prestazione che consideriamo <em>deficitaria</em> da una prestazione che consideriamo <em>nella norma</em> (da Mondini, Mapelli, Arcara, 2022)</p>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-costruzione-istogramma" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-costruzione-istogramma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-costruzione-istogramma-1.png" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-costruzione-istogramma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.3: Costruzione di una distribuzione di dati normativi a partire dalle singole osservazioni. In (a) è rappresentata una sola osservazione (punteggio = 5). In (b) sono rappresentate tre osservazioni (un punteggio di 2 e due punteggi di 5): ogni osservazione è visibile come un singolo quadratino, cosicché un punteggio ottenuto da più persone sia rappresentato da più quadratini impilati. In (c) è rappresentata una distribuzione completa, costruita impilando ogni singola osservazione di un ipotetico gruppo di riferimento di 20 persone. In (d) alla stessa distribuzione è stata aggiunta una soglia (linea verticale), che permette di distinguere le prestazioni considerate “nella norma” da quelle che non lo sono. (Adattato da Mondini, Mapelli, Arcara, Semeiotica e diagnosi neuropsicologica)
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Prestazione nella norma</strong> Con questa locuzione si indica un punteggio che, in relazione ai dati normativi, è <em>entro</em> una soglia che ci aiuta a identificare prestazioni potenzialmente anomale. In genere si considera nella norma un punteggio che è uguale o migliore al valore che delimita il 5% dei punteggi peggiori<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. <!-- NOTA GIORGIO: valutare se mettere invece semplificato con più basso, per poi rimandare a nota --></p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Prestazione deficitaria</strong> Con questa locuzione si indica un punteggio che, in relazione ai dati normativi, è <em>oltre</em> una soglia (spesso nota come cut-off di normalità) che ci aiuta a identificare prestazioni potenzialmente anomale. In genere si considera deficitario un punteggio peggiore del valore che delimita il 5% delle prestazioni peggiori<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>.</p>
+</div>
+</div>
+<p>Siamo partiti da una distribuzione di persone che consideriamo <em>sane</em> o normali e i dati normativi ci hanno permesso di ottenere una soglia che ci permette di classificare delle prestazioni come <em>prestazione nella norma</em> oppure come <em>prestazione deficitaria</em>.</p>
+<!-- NOTA GIORGIO: FIGURA figura prestazione prestazione deficiaria deficit. A destra una serie di baloon, es. 
+ansia, scarsa motivazione, volontò di simulare, DEFICIT, e tutte queste portano a prestazione deficitaria. Il punto è non sempre una prestazione deficitaria è dovuta al deficit. Volendo citabile modus tollens -->
+<!-- NOTA GIORGIO: FIGURA CHE SOTTOLINEA ULTERIORMENTE DEFICIT: immagine di un neuropsicologo? Il mio paziente ha un possibile declino? e una riga che dice che in questo caso interesse è in peggioramento non deficit. Mel testo mettere che poi prestazione deficitaria è speso associata ad un peggioramento proprio perché non abbiamo dati prima o premorbosi) -->
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Riflessione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Il termine <em>prestazione deficitaria</em> porta con sé dei problemi perché sembra inevitabilmente suggerire che c’è un deficit. Questa però è solo una delle possibili ragioni. Un termine forse più neutro che potrebbe indurre meno in errore è <em>prestazione al di sotto della soglia di normalità</em> (o al di sopra, nei test in cui il punteggio è descritto). In questa maniera ci limiteremmo a descrivere cosa è, lasciando alla fase dell’Interpretazione (Capitolo 10), decidere se è un deficit oppure no. In questo libro è stato scelto di mantenere il termine “prestazione deficitaria”, nonostante questi possibili limiti, per uniformarsi a prassi di utilizzo del linguaggio in neuropsicologia.</p>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-classificazione-soglia" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-classificazione-soglia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-classificazione-soglia-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-classificazione-soglia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.4: Classificazione di un punteggio rispetto ad una soglia. A sinistra, la distribuzione dei punteggi nel gruppo di riferimento (dati simulati): l’area a destra della soglia (in grigio) corrisponde ai punteggi considerati “nella norma”, l’area a sinistra della soglia (in blu) ai punteggi considerati “deficitari”. A destra, la classificazione che ne risulta, a seconda che il punteggio osservato sia sopra o sotto la soglia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>L’uso del termine <em>prestazione deficitaria</em> come una prestazione ottenuta da sani, potrebbe sembrare piuttosto “pericoloso”, ma in questo caso è sensato perché è proprio conseguenza della definizione che adottiamo (o più genericamente “un deficit”, vedi anche <a href="#deficit-peggioramenti">Deficit e peggioramento</a>). Ci sono però alcuni punti che conseguono da questa definizione che è importante sottolineare:</p>
+<ol type="1">
+<li><p>La definizione di prestazione deficitaria non implica necessariamente una <em>disabilità</em> o una qualche forma di problema grave. Anzi è importante non confondere i due concetti. Abbiamo definito prestazione deficitaria come una prestazione ottenuta a partire da persone che erano normali per definizione, senza tirare in causa persone che avessero un qualche tipo di problema.</p></li>
+<li><p>Inevitabilmente, alcuni tra i soggetti che assumevamo essere <em>sani</em>, avranno delle prestazioni deficitarie. Questa potrebbe sembrare un’affermazione priva di senso, ma risulta invece ovvia quando si vede la <a href="#fig-costruzione-istogramma" class="quarto-xref">Figura&nbsp;<span>3.3</span></a>. Proprio perché definiamo la nostra soglia come il valore che delimita le prestazioni più basse dei sani, inevitabilmente anche alcuni dei sani potrebbero ottenere valori inferiori a quella soglia (nella figura il quadratino più a sinistra, in corrispondenza del punteggio 0). Ci troviamo quindi di fronte ad una sorta di paradosso già in partenza, definiamo <em>deficitarie</em> alcune prestazioni osservate in individui sani.</p></li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Per il modo in cui vengono definite, sulla base dei dati normativi, le soglie che separano le prestazioni nella norma da quelle deficitarie, una certa percentuale di soggetti sani — compresi alcuni individui del campione normativo — otterrà punteggi che verranno classificati come <em>prestazione deficitaria</em>. Non si tratta di un’anomalia, ma di una conseguenza inevitabile del principio utilizzato per stabilire la soglia.</p>
+</div>
+</div>
+<p>Questa apparente stranezza diventa ancora più tale se facciamo un piccolo esperimento mentale. Immaginate di raccogliere i dati su una variabile qualsiasi, ad esempio l’altezza, di un gruppo di persone. Sono tutte persone che non hanno particolari problemi nella vita quotidiana e quindi consideriamo <em>sane</em> nel senso utilizzato finora per i dati normativi. Immaginate di costruire un grafico come quello riportato nella <a href="#fig-costruzione-istogramma" class="quarto-xref">Figura&nbsp;<span>3.3</span></a> e di calcolare quindi una soglia con lo stesso principio e di ottenere il valore 145 cm. Utilizzando la definizione di sopra (di classificazione di valori al di sotto della soglia come deficitaria), stiamo definendo che quei valori sono <em>deficitari</em> e non, semplicemente, particolarmente bassi relativamente al gruppo di riferimento. Questa conclusione potrebbe sembrare stridente, ma è una naturale conseguenza della definizione da cui siamo partite. Questa conseguenza diventa ancora più rilevante se applicata nell’ambito dei disturbi evolutivi: la comune soglia utilizzata per la soglia di prestazioni deficitarie, fa sì che prendendo qualsiasi gruppo di bambini <em>sani</em>, inevitabilmente parte di essi otterranno punteggi “deficitari” (per definizione, circa il 5% di quelli che hanno composto i dati normativi, e all’incirca la stessa percentuale se si facessero molte classificazioni di bambini “normali”).</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>La definizione di <em>prestazione deficitaria</em> utilizzata sopra tende a confondere perché alla parola “deficit” associamo automaticamente problemi nella vita quotidiana, disabilità o gravi mancanze, ma queste non sono necessariamente presenti in persone con prestazioni deficitarie.</p>
+</div>
+</div>
+<p>Questa definizione e queste considerazioni non sono problematiche in sé, ma è utile sottolinearle per chiarire che, nel momento in cui utilizziamo i dati normativi per delle classificazioni, questa è proprio la definizione che abbiamo dato di prestazione deficitaria, identificata come prestazione al di là di un valore soglia (statistica).</p>
+<!-- NOTA GIORGIO: qui stai usando "punteggio deficitario", ma dopo "deficit". Da chiarire e sottolineare, magari con figura -->
+</section>
+<section id="perché-usiamo-i-dati-normativi-per-definire-i-deficit" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="perché-usiamo-i-dati-normativi-per-definire-i-deficit"><span class="header-section-number">3.4.2</span> Perché usiamo i dati normativi per definire i deficit?</h3>
+<p>Una domanda lecita che potrebbe sorgere è: perché utilizziamo i dati normativi per definire i deficit? Per esempio, non potrebbe essere più semplice prendere dei pazienti con problemi di memoria e usarli come <em>criterio</em> (vedi <a href="../chapters/Validita-Affidabilita.html#validita-criterio">Validità di criterio</a>)? Questo approccio sposterebbe il problema perché non definiremmo più il deficit esclusivamente a partire dai sani, e aprirebbe tutta una serie di scenari analitici ulteriori (approfonditi nel Capitolo 4). Il perché questo non avviene è molto semplice e ancora una volta si può comprendere con un semplice esperimento mentale. Immaginiamo di voler adottare questo approccio e quindi selezionare delle persone con problemi di memoria e utilizzare un test per trovare la soglia ottimale che discrimina tra persone con deficit di memoria da persone sane. Il problema si pone già subito: come definireste le persone con problemi di memoria? Qui volutamente non ho definito “con deficit di memoria”, ma di fatto è lo stesso, a meno di non fornire una definizione dettagliata e diversa di “problema” di memoria. Si potrebbe pensare di utilizzare un altro test che identifichi il deficit/problema di memoria, ma avremmo solo rinviato il problema. Il secondo test, infatti, avrebbe lo stesso problema del primo test: come definire il deficit/problema di memoria? Potremmo immaginare che il secondo test dovrebbe fare riferimento ad un terzo e così via, di fatto portando ad un <em>regressus ad infinitum</em>, che certamente non porterebbe ad alcuna soluzione. <!-- valutare se considereare possibile valutazione sterna ecologica --></p>
+<p>La ragione per cui usiamo i dati normativi può essere considerata come molto pragmatica: proprio poiché <em>non sappiamo bene come definire il deficit, lo definiamo come prestazione tra le più basse ottenute tra soggetti sani</em>.</p>
+</section>
+</section>
+<section id="deficit-peggioramenti" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="deficit-peggioramenti"><span class="header-section-number">3.5</span> Deficit e peggioramento</h2>
+<p>Prima di procedere con la nostra disamina dei principi alla base dei dati normativi, è importante definire alcuni termini fondamentali, molto comuni nella neuropsicologia clinica: <em>deficit</em>, <em>peggioramento</em>, <em>compromissione</em>, <em>declino</em>[^def-norm]. Mentre alcuni termini sono realmente diffusi nella letteratura, come <em>deficit</em> e <em>declino</em>, alcune distinzioni sono state create ad-hoc nella stesura di questo libro<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> proprio per evitare la confusione terminologica che è presente in letteratura, italiana e internazionale.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Deficit (cognitivo)</strong> Il deficit è una mancanza o anomalia funzionale, definita rispetto ad un gruppo di riferimento. <!-- NOTA GIORGIO: cerca se c'è letteratura migliore --></p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Peggioramento (cognitivo)</strong> <!-- NOTA GIORGIO: danno o declino? O cosa? forse "compromissione?" --> Si intende una diminuzione in un aspetto del funzionamento cognitivo, che non sia riconducibile ad aspetti fisiologici della crescita o invecchiamento e che sia quindi causato da una malattia neurodegenerativa o da un evento traumatico (fisico o non). Si possono distinguere due tipi di peggioramento: compromissione cognitiva e declino cognitivo.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Compromissione (cognitiva)</strong> <!-- NOTA GIORGIO: danno o declino? O cosa? forse "compromissione?" --> Un <em>peggioramento</em> del funzionamento cognitivo che ci si attende non sia progressivo. In genere la compromissione avviene in seguito ad un evento traumatico (come un <em>trauma cranico</em> o uno <em>stroke</em>). Può essere, o no, reversibile.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Declino (cognitivo)</strong> <!-- NOTA GIORGIO: danno o declino? O cosa? forse "compromissione?" --> Un <em>peggioramento</em> del funzionamento cognitivo che si attende essere progressivo nel tempo. In genere il declino avviene a causa di una malattia neurodegenerativa e spesso non è reversibile.</p>
+</div>
+</div>
+<p>Prima di passare ad un approfondimento di ciascuno di questi concetti è importante distinguere degli aggettivi comunemente associati a questi termini, <em>acquisito</em> o <em>evolutivo</em>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Acquisito</strong> Aggettivo che definisce l’origine di un deficit o peggioramento. Indica che l’alterazione è stata conseguenza di un evento avvenuto in età adulta o dopo che è stata raggiunta una maturità nel funzionamento cognitivo. <!-- NOTA GIORGIO: da rivedere --></p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definizione
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Evolutivo</strong> <!-- NOTA GIORGIO: danno o declino? O cosa? forse "compromissione?" --> Aggettivo che definisce l’origine di un deficit o peggioramento. Indica che l’alterazione è stata conseguenza di un evento avvenuto in età di sviluppo o prima che sia stata raggiunta una maturità nel funzionamento cognitivo.</p>
+</div>
+</div>
+<p>Ciascuno di questi aggettivi è spesso utilizzato insieme al termine <em>deficit</em> per specificare diversi tipi di origine dei disturbi: quindi <em>deficit acquisito</em> o <em>deficit evolutivo</em>. Anche se non è comune come utilizzo, sarebbe utile distinguere anche tra equivalenti tipi (“peggioramento acquisito” e “peggioramento evolutivo”), questi termini non sono utilizzati comunemente. Infatti, come vedremo nel paragrafo (disturbi cognitivi nell’età evolutiva) <!-- NOTA GIORGIO: migliora qui -->, problemi nell’età evolutiva sono principalmente associati a deficit, piuttosto che a peggioramenti. Questo è primariamente legato al fatto che nell’età evolutiva, con un funzionamento cognitivo non ancora sviluppato è difficile poter parlare di peggioramenti, senza che essi siano veramente rilevanti e quindi classificabili come veri e propri deficit.</p>
+<section id="deficit-approfondimento-ed-esempi" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="deficit-approfondimento-ed-esempi"><span class="header-section-number">3.5.1</span> Deficit: approfondimento ed esempi</h3>
+<p>Il <em>deficit</em> è un concetto che è intrinsecamente legato al gruppo di riferimento con cui avviene un confronto e anzi, è definito proprio sulla base del confronto rispetto a questo gruppo. Se un bambino non riesce ancora a leggere a 7 anni, viene considerato avere un deficit, proprio perché, se confrontato con i pari, non è in grado di svolgere un’attività ed ha una mancanza funzionale che lo porta ad avere una differenza che è considerata clinicamente (e spesso anche socialmente) rilevante. Se il gruppo fosse definito in maniera differente una stessa caratteristica potrebbe non essere considerata un deficit. Ad esempio, se considerassimo un gruppo di bambini tra i 5 e 9 anni, non saper leggere non sarebbe più considerato un deficit, perché molti bambini (presumibilmente i più piccoli), non sarebbero in grado di farlo, rendendo quindi il “non leggere” una caratteristica non più anomala. Se un adulto ha un deficit nell’inibizione, questo è ancora una volta definito sulla base del gruppo di riferimento, indica che rispetto a questo gruppo, il livello in compiti di inibizione è talmente basso, da poter essere considerato una mancanza <em>relativamente a quel gruppo</em>. Il deficit è quindi un concetto definito in maniera <em>normativa</em>, riflette il confronto dell’individuo da valutare con un gruppo di riferimento, quello dei <em>dati normativi</em>.</p>
+</section>
+<section id="peggioramento-approfondimento-ed-esempi" class="level3" data-number="3.5.2">
+<h3 data-number="3.5.2" class="anchored" data-anchor-id="peggioramento-approfondimento-ed-esempi"><span class="header-section-number">3.5.2</span> Peggioramento: approfondimento ed esempi</h3>
+<p>Il <em>peggioramento</em> è invece un concetto che è legato al confronto di un individuo con sé stesso e con un livello precedentemente raggiunto stabilmente. Abbiamo distinto due tipi di peggioramenti (compromissione e declino), per catturare due sfumature diverse che spesso hanno rilevanza diagnostica e prognostica <!-- NOTA GIORGIO, ma che non sono distinguibili se il riferimento è ad una singola valutazione. --> Come esempi di compromissione, un adolescente che dopo un trauma cranico non riesce a concentrarsi più come prima, ha verosimilmente subito un peggioramento, così come un paziente che in seguito ad uno stroke, ha difficoltà di lettura che non aveva prima. Come esempi di declino, una persona potrebbe cominciare ad avere un graduale peggioramento nella memoria in età avanzata per l’insorgere di una malattia neurodegenerativa, o una persona con sclerosi multipla, potrebbe avere un peggioramento nell’attenzione come conseguenza di una ricaduta. Il peggioramento è dunque un concetto definito in maniera detta <em>ipsativa</em>, perché riflette il confronto di un individuo con sé stesso.</p>
+<p>Negli esempi finora elencati abbiamo usato il termine “peggioramento” proprio per indicare un generale peggioramento e volutamente non abbiamo né usato, né fatto riferimento al già menzionato concetto di deficit. La relazione tra i due verrà spiegata meglio nel prossimo paragrafo.</p>
+</section>
+<section id="relazione-tra-deficit-e-peggioramento" class="level3" data-number="3.5.3">
+<h3 data-number="3.5.3" class="anchored" data-anchor-id="relazione-tra-deficit-e-peggioramento"><span class="header-section-number">3.5.3</span> Relazione tra deficit e peggioramento</h3>
+<p>Nel discutere di deficit e peggioramento abbiamo sottolineato quanto è importante considerare questi concetti come distinti. Questo può essere sembrato finora una sorta di esercizio di stile semantico, ma come vedremo ha un importante impatto nella valutazione neuropsicologica e anche, in certi casi, nella correttezza delle interpretazioni che sono supportate anche dal linguaggio che utilizziamo.</p>
+<p>In breve, il motivo per cui è importante distinguere questi termini è perché le condizioni che descrivono sono ortogonali: possiamo avere deficit con o senza peggioramento, o un peggioramento, ma con o senza deficit.</p>
+<p>La <a href="#fig-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.5</span></a> illustra questa distinzione con dati fittizi: a sinistra due casi di compromissione, in cui il punteggio scende bruscamente dopo alcune valutazioni iniziali stabili, avvenute prima dell’evento acuto e lesivo; a destra due casi di declino, in cui il punteggio peggiora in modo graduale, valutazione dopo valutazione. Tutte le traiettorie, in entrambi i pannelli, condividono lo stesso andamento stabile nelle valutazioni iniziali, perché prima dell’evento acuto (o dell’inizio della degenerazione) non c’è ancora nessuna differenza da osservare. In un caso (triangoli, linea nera tratteggiata) il punteggio finisce sotto la soglia per il deficit, in un altro (diamanti, linea grigia tratteggiata) resta sempre sopra la soglia. Come riferimento, è riportato anche un profilo di prestazione attesa (cerchi, linea grigia continua), che a differenza delle traiettorie di sviluppo viste più avanti in questo capitolo è qui stabile nel tempo, dato che nell’adulto non ci si attende una crescita ma il mantenimento del livello di funzionamento raggiunto.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-compromissione-declino" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-compromissione-declino-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-compromissione-declino-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-compromissione-declino-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.5: Andamento simulato del punteggio a un test in dieci valutazioni ripetute nel tempo, per due casi di compromissione (a sinistra) e due casi di declino (a destra), con lo stesso schema di colori/simboli usato per le traiettorie ipotetiche nella <a href="#fig-traiettoria-sviluppo" class="quarto-xref">Figura&nbsp;<span>3.7</span></a> (solo nero o scale di grigio). Tutte le traiettorie condividono lo stesso andamento stabile nelle prime tre valutazioni, prima dell’evento acuto o dell’inizio della degenerazione (linea sottile verticale). Il profilo “Performance attesa” (cerchi, linea continua) rappresenta l’andamento, stabile nel tempo, di una persona senza peggioramento. Il caso “Deficit non raggiunto” (diamanti, linea tratteggiata) si allontana dalla prestazione attesa ma resta sempre sopra la soglia per il deficit (linea tratteggiata orizzontale). Il caso “Deficit raggiunto” (triangoli, linea tratteggiata) scende sotto la soglia: bruscamente e poi stabilmente a sinistra, gradualmente a destra.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>La stessa distinzione è riassunta anche nella <a href="#fig-tabella-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.6</span></a>, con un esempio per ciascuna combinazione.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-tabella-compromissione-declino" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-tabella-compromissione-declino-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-tabella-compromissione-declino-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-tabella-compromissione-declino-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.6: Sintesi delle quattro combinazioni illustrate nella <a href="#fig-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.5</span></a> (compromissione/declino, con/senza deficit) relative ad un disturbo acquisito, con un esempio clinico per ciascuna. Le colonne seguono lo stesso ordine della figura precedente; le etichette di riga riprendono gli stessi colori usati lì per i due casi (nero = deficit raggiunto, grigio = deficit non raggiunto).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Attenzione a non confondere deficit con peggioramento. Un danno cerebrale o una malattia degenerativa potrebbero causare un peggioramento senza che questo raggiunga il livello da essere considerato <em>deficit</em>.</p>
+</div>
+</div>
+<p>Perché è importante distinguere tra tutte queste condizioni? In breve, perché sono domande diverse che possono sorgere durante la valutazione neuropsicologica. In alcuni casi, potremmo essere interessati a capire se la condizione.</p>
+<!-- NOTA GIORGIO: IMPORTANTE FAI FIGURA RIASSUNTIVA DI CLASSIFICAZIONE PROPOSTA -->
+<p>Un caso di deficit senza peggioramento è quando il disturbo è presente sin dalla nascita o compare in età evolutiva.</p>
+</section>
+<section id="deficit-pegg-evol" class="level3" data-number="3.5.4">
+<h3 data-number="3.5.4" class="anchored" data-anchor-id="deficit-pegg-evol"><span class="header-section-number">3.5.4</span> Deficit e peggioramento nell’età evolutiva</h3>
+<p>Gli esempi fatti finora, si sono concentrati su casi di neuropsicologia clinica dell’adulto e cioè casi in cui sia possibile effettivamente pensare ad un <em>peggioramento</em> (nel senso di diminuzione rispetto ad abilità precedente). Nel caso dei disturbi dello sviluppo, un’alterazione non corrisponde necessariamente ad un peggioramento: potrebbe essere una performance che è stabile invece di crescere oppure con un tasso di crescita che non è in linea con quello atteso rispetto all’età. In tal caso quello che spesso accade è quindi riferirsi ad una popolazione di riferimento (in genere bambini della stessa età), e considerare delle traiettorie di sviluppo e la loro variabilità. Se la bambina/il bambino hanno una prestazione molto diversa dalla traiettoria attesa, allora si considera che vi è un <em>deficit</em>. Andando infatti nello specifico la definizione che useremmo (vedremo anche da un punto di vista statistico nel corso di questo capitolo <!-- NOTA GIORGIO aggiungi qui citazione a paragrafo --> ), è in tutto e per tutto analoga a quella di deficit che si applica anche nel caso dell’adulto.</p>
+<p>Non è difficile però considerare delle situazioni in cui avviene un <em>peggioramento</em> che non è strettamente deficit anche nel caso di età evolutiva. Ipotizziamo per esempio una/un bambina/o che subisce un trauma cranico e dopo questo mostra un leggero peggioramento, senza che sia però classificabile come deficit. Questo sarebbe in tutto e per tutto simile a quanto descritto nella <a href="#fig-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.5</span></a> (pannello di destra, linea nera). Sebbene sia teoricamente possibile, questo è raramente considerato come indagabile: in questo caso infatti è difficile distinguere un reale peggioramento (cioè leggero cambio della traiettoria di sviluppo), da quella che è invece la traiettoria già in essere per quell’individuo.</p>
+<p>La <a href="#fig-traiettoria-sviluppo" class="quarto-xref">Figura&nbsp;<span>3.7</span></a> illustra questi concetti con dati simulati, in un formato analogo alla <a href="#fig-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.5</span></a> ma adattato alle traiettorie di sviluppo: a sinistra un possibile evento acuto (come un trauma cranico), a destra una crescita atipica che si allontana gradualmente da quella attesa. Una differenza importante rispetto alla figura sull’adulto: lì le due linee colorate erano due scenari alternativi completi; qui invece c’è una singola traiettoria osservata (nera), nota fino alla valutazione più recente, da cui si diramano diverse traiettorie future ipotetiche (grigie). Un’altra differenza è che, a differenza della soglia fissa della <a href="#fig-compromissione-declino" class="quarto-xref">Figura&nbsp;<span>3.5</span></a>, qui la normalità attesa è una fascia che cresce con l’età (in azzurro): non solo la soglia, ma la prestazione stessa è attesa in crescita.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-traiettoria-sviluppo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-traiettoria-sviluppo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Dati-Normativi_files/figure-html/fig-traiettoria-sviluppo-1.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-traiettoria-sviluppo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3.7: Traiettoria di sviluppo simulata (linea nera, punti pieni) dalla valutazione a 1 anno fino alla valutazione più recente, a 4 anni, identica nei due pannelli. Da qui si diramano tre traiettorie future ipotetiche per pannello, tutte in grigio scuro e incluse nella stessa legenda della traiettoria osservata. A sinistra (Peggioramento acuto): un evento acuto (linea verticale) può causare un peggioramento improvviso del punteggio; una traiettoria non ne risente e prosegue come atteso (cerchi, linea continua), una scende ma resta entro la fascia di normalità (diamanti, linea tratteggiata), una scende al punto da uscire subito dalla fascia e vi resta (triangoli, linea tratteggiata). A destra (Crescita atipica): dallo stesso punto (linea verticale “inizio della divergenza”) la crescita può proseguire in linea con l’attesa (cerchi, linea continua), rallentare restando comunque entro la fascia (diamanti, linea tratteggiata), oppure allontanarsene gradualmente fino a uscirne (triangoli, linea tratteggiata). La fascia colorata rappresenta, in entrambi i pannelli, l’intervallo di normalità (soglia superiore e inferiore) atteso dal gruppo di riferimento per ciascuna età.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<!-- Danno è un inferenza ulteriore, deficit potrebbe essere la definizione (definisco deficit se un gruppo). Nel danno serve un caso più possibile simile a quello che sto valutando, nel caso di deficit spesso si decide un gruppo (arbitrario) di riferimento. Es. una persona che ha avuto gravi mancanze affettive nello sviluppo potrebbe avere un deficit, ma potrebbe non essere strano per persone che hanno avuto gravi mancanze. (vedi paragrafo dati normativi e rappresentatività)
+
+-->
+</section>
+<section id="confusione-terminologica-letteratura" class="level3" data-number="3.5.5">
+<h3 data-number="3.5.5" class="anchored" data-anchor-id="confusione-terminologica-letteratura"><span class="header-section-number">3.5.5</span> Confusione terminologica nella letteratura</h3>
+<p>Nel corso dei precedenti paragrafi sono stati introdotti una serie di termini e sono state date motivazioni del perché è utile utilizzare questi termini diversi: esistono concetti rilevanti per la neuropsicologia clinica che è utile distinguere con termini diversi. Questi stessi concetti sono spesso confusi e con significati almeno parzialmente sovrapposti.</p>
+<p>In assenza di un esame sistematico della letteratura, cito innanzitutto “La valutazione neuropsicologica” o “Neuropsychological Assessment” di Muriel Lezak, una delle madri della neuropsicologia moderna (<!--- CITAZIONI QUI -->). Nelle diverse edizioni del suo importantissimo manuale Muriel Lezak usa specificamente il termine <em>deficit</em> per indicare un danno sostenuto in seguito ad un evento. Lezak infatti parla specificamente di “quantità di deficit sostenuto”, come se si potesse ricevere più o meno deficit<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>.<br>
+La definizione di deficit quindi è più simile a quella che abbiamo dato in questo testo a <em>peggioramento</em>, ma crea potenziali ambiguità soprattutto in caso di disturbi del neurosviluppo, in cui è utile la presenza di un termine specifico che ha solo valore rispetto al confronto con un gruppo di riferimento. Ad esempio, un “deficit di lettura” in un bambino che ha questo disturbo sin da piccolo, non ha un senso di peggioramento rispetto ad una condizione precedente, ma solo perché la maggior parte dei pari hanno una performance di lettura migliore. Lezak stessa inoltre in vari casi usa un altro termine, in inglese <em>impairment</em> (tr. let. “compromissione”), con significato molto simile a quello che aveva usato prima per deficit. Ad esempio nella descrizione di un caso clinico Lezak parla di un “intervento chirurgico che aveva fermato il sanguinamento, ma lo aveva lasciato con un <em>impairment</em> nella memoria”<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>.</p>
+<p>Considerando invece un ambito prettamente italiano e considerando il “Manuale di Neuropsicologia” (Vallar &amp; Papagno), è interessante notare come attraverso tutto il testo sia utilizzato comunemente (più o meno in ogni capitolo), il termine “deficit” per indicare vari tipi di compromissioni importanti che si possono avere in seguito a danni neurologici e tipici della neuropsicologia classica. Il termine deficit è utilizzato attraverso il libro sia nel senso di peggioramento, generico, sia come compromissione più o meno grave (ad esempio associata a sintomi classici della neuropsicologia). Nel capitolo dedicato però agli aspetti statistici della neuropsicologia, in cui è dato spazio alla spiegazione del metodo dei Punteggi Equivalenti e di altri metodi, la parola “deficit” o “compromissione” non viene mai utilizzata. Questa è una scelta saggia visto che il capitolo è incentrato su dati normativi e quindi su soggetti “sani” o “normali” e si parla semmai di bassa probabilità di osservare alcune prestazioni quando si è sani (questo aspetto è approfondito <!-- NOTA GIORGIO: Espandi e capisci dove mettere qui -->). Lo stesso glossario a fine del capitolo metodologico, non fornisce infatti una definizione né per deficit, né per compromissione. Questo non è però da considerare come una critica o come sbagliato, dal momento che questo glossario fornisce definizioni di termini psicometrici e statistici. A mio avviso però, la mancanza di una chiara definizione di questi termini rischia di creare una scollatura tra gli aspetti metodologici e la quotidianità clinica, in cui sono meno comuni termini tecnici statistici, mentre sono comuni e rilevanti termini come <em>deficit</em> o <em>compromissione</em> il cui utilizzo in senso generico o poco definito, rischia di creare ambiguità o addirittura diversi significati tra diversi professionisti.</p>
+<!-- NOTA GIORGIO: capire meglio quale punto vuoi fare qui -->
+<p>L’ambiguità terminologica si può riscontrare anche in altre sedi, non strettamente confinate alla neuropsicologia clinica. La seconda sorgente in cui la scelta terminologica può creare confusione è quella dei manuali dell’<em>International Classification of Functioning, Disability and Health (ICF)</em> (World Health Organization, 2013)<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>. In questi manuali infatti il termine <em>impairment</em> è definito come “Problems in body function and structure such as significant deviation or loss” (tr. let. “problemi in funzione e struttura corporea come deviazione significativa o perdita”), di fatto includendo sia la “deviazione”, che in questo libro è stato legato al concetto di <em>deficit</em>, sia quello della “perdita”, che è legata al concetto di <em>peggioramento</em>.</p>
+</section>
+</section>
+<section id="utilita-pragmatica-soglie" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="utilita-pragmatica-soglie"><span class="header-section-number">3.6</span> L’utilità pragmatica delle soglie</h2>
+<!-- citazioni paper lakens -->
+<!-- NOTA GIORGIO, come raggruppo i metodi? forse meglio group-based e regression-based? -->
+</section>
+<section id="scegliere-i-dati-normativi-appropriati" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="scegliere-i-dati-normativi-appropriati"><span class="header-section-number">3.7</span> Scegliere i dati normativi appropriati</h2>
+<section id="dati-normativi-appropriati-per-deficit" class="level3" data-number="3.7.1">
+<h3 data-number="3.7.1" class="anchored" data-anchor-id="dati-normativi-appropriati-per-deficit"><span class="header-section-number">3.7.1</span> Dati normativi appropriati per deficit</h3>
+</section>
+<section id="dati-normativi-appropriati-per-peggioramento" class="level3" data-number="3.7.2">
+<h3 data-number="3.7.2" class="anchored" data-anchor-id="dati-normativi-appropriati-per-peggioramento"><span class="header-section-number">3.7.2</span> Dati normativi appropriati per peggioramento</h3>
+</section>
+</section>
+<section id="inferenze-dati-normativi" class="level2" data-number="3.8">
+<h2 data-number="3.8" class="anchored" data-anchor-id="inferenze-dati-normativi"><span class="header-section-number">3.8</span> Inferenze a partire dal confronto con dati normativi</h2>
+<section id="inferire-un-deficit" class="level3" data-number="3.8.1">
+<h3 data-number="3.8.1" class="anchored" data-anchor-id="inferire-un-deficit"><span class="header-section-number">3.8.1</span> Inferire un deficit</h3>
+</section>
+<section id="inferire-un-peggioramento" class="level3" data-number="3.8.2">
+<h3 data-number="3.8.2" class="anchored" data-anchor-id="inferire-un-peggioramento"><span class="header-section-number">3.8.2</span> Inferire un peggioramento</h3>
+</section>
+</section>
+<section id="riassunto-intermedio" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="riassunto-intermedio"><span class="header-section-number">3.9</span> Riassunto intermedio</h2>
+</section>
+<section id="metodi-statistici-base-per-i-dati-normativi" class="level2" data-number="3.10">
+<h2 data-number="3.10" class="anchored" data-anchor-id="metodi-statistici-base-per-i-dati-normativi"><span class="header-section-number">3.10</span> Metodi statistici base per i dati normativi</h2>
+<section id="percentili" class="level3" data-number="3.10.1">
+<h3 data-number="3.10.1" class="anchored" data-anchor-id="percentili"><span class="header-section-number">3.10.1</span> Percentili</h3>
+<!-- forse non mettere percentili, ma mettere direttamente z-scores come prima -->
+</section>
+<section id="z-score" class="level3" data-number="3.10.2">
+<h3 data-number="3.10.2" class="anchored" data-anchor-id="z-score"><span class="header-section-number">3.10.2</span> Z-score</h3>
+<section id="limiti-dei-z-scores" class="level4" data-number="3.10.2.1">
+<h4 data-number="3.10.2.1" class="anchored" data-anchor-id="limiti-dei-z-scores"><span class="header-section-number">3.10.2.1</span> Limiti dei z-scores</h4>
+</section>
+</section>
+<section id="percentili-non-parametrici" class="level3" data-number="3.10.3">
+<h3 data-number="3.10.3" class="anchored" data-anchor-id="percentili-non-parametrici"><span class="header-section-number">3.10.3</span> Percentili non parametrici</h3>
+<section id="limiti-dei-percentili-non-parametrici" class="level4" data-number="3.10.3.1">
+<h4 data-number="3.10.3.1" class="anchored" data-anchor-id="limiti-dei-percentili-non-parametrici"><span class="header-section-number">3.10.3.1</span> Limiti dei percentili non parametrici</h4>
+</section>
+</section>
+<section id="percentili-o-probabilità" class="level3" data-number="3.10.4">
+<h3 data-number="3.10.4" class="anchored" data-anchor-id="percentili-o-probabilità"><span class="header-section-number">3.10.4</span> Percentili o probabilità?</h3>
+<!-- forse anche paragrafo Percentili o probabilità -->
+</section>
+<section id="altri-metodi-statistici-per-i-dati-normativi" class="level3" data-number="3.10.5">
+<h3 data-number="3.10.5" class="anchored" data-anchor-id="altri-metodi-statistici-per-i-dati-normativi"><span class="header-section-number">3.10.5</span> Altri metodi statistici per i dati normativi</h3>
+<section id="t-test-di-crawford" class="level4" data-number="3.10.5.1">
+<h4 data-number="3.10.5.1" class="anchored" data-anchor-id="t-test-di-crawford"><span class="header-section-number">3.10.5.1</span> t-test di Crawford</h4>
+</section>
+</section>
+<section id="dati-normativi-e-rappresentatività" class="level3" data-number="3.10.6">
+<h3 data-number="3.10.6" class="anchored" data-anchor-id="dati-normativi-e-rappresentatività"><span class="header-section-number">3.10.6</span> Dati normativi e rappresentatività</h3>
+</section>
+</section>
+<section id="metodi-di-regressione-per-i-dati-normativi" class="level2" data-number="3.11">
+<h2 data-number="3.11" class="anchored" data-anchor-id="metodi-di-regressione-per-i-dati-normativi"><span class="header-section-number">3.11</span> Metodi di regressione per i dati normativi</h2>
+<section id="z-scores-su-residui-di-un-modello" class="level3" data-number="3.11.1">
+<h3 data-number="3.11.1" class="anchored" data-anchor-id="z-scores-su-residui-di-un-modello"><span class="header-section-number">3.11.1</span> Z-scores su residui di un modello</h3>
+</section>
+<section id="i-punteggi-equivalenti" class="level3" data-number="3.11.2">
+<h3 data-number="3.11.2" class="anchored" data-anchor-id="i-punteggi-equivalenti"><span class="header-section-number">3.11.2</span> I Punteggi Equivalenti</h3>
+</section>
+<section id="il-metodo-di-crawford-garthwaite" class="level3" data-number="3.11.3">
+<h3 data-number="3.11.3" class="anchored" data-anchor-id="il-metodo-di-crawford-garthwaite"><span class="header-section-number">3.11.3</span> Il metodo di Crawford &amp; Garthwaite</h3>
+<!-- pensa se scrivere già la sezione di Approfondimenti Tecnici, magari insieme a Alessio Facchin -->
+</section>
+</section>
+<section id="nella-pratica-clinica-come-comportarsi-quando-ci-sono-più-norme-a-disposizione" class="level2" data-number="3.12">
+<h2 data-number="3.12" class="anchored" data-anchor-id="nella-pratica-clinica-come-comportarsi-quando-ci-sono-più-norme-a-disposizione"><span class="header-section-number">3.12</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: come comportarsi quando ci sono più norme a disposizione?</h2>
+<!--
+- sono veramente equivalenti o alcune sono migliori? (es. più simili al paziente)
+- se sono equivalenti, puoi proprio anche citare approccio Multiverse, come possibile estensione concettuale.
+-->
+</section>
+<section id="nella-pratica-clinica-confondere-peggioramento-vs-deficit." class="level2" data-number="3.13">
+<h2 data-number="3.13" class="anchored" data-anchor-id="nella-pratica-clinica-confondere-peggioramento-vs-deficit."><span class="header-section-number">3.13</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: confondere peggioramento vs deficit.</h2>
+<p>In persone poco tipiche la corrispondenza tra deficit e peggioramento è meno ragionevole. <!-- (Aggiungere figure qui, sia per persona che peggiora, ma non va sotto soglia, che viceversa persona che è sotto soglia, ma non peggiora). Altro modo di formulare la cosa è dire che un peggioramento può o non può (se la persona non è tipica, essere un deficit) --></p>
+</section>
+<section id="nella-pratica-clinica-interpretare-un-risultato-tra-due-fasce-di-età-o-scolarità." class="level2" data-number="3.14">
+<h2 data-number="3.14" class="anchored" data-anchor-id="nella-pratica-clinica-interpretare-un-risultato-tra-due-fasce-di-età-o-scolarità."><span class="header-section-number">3.14</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: interpretare un risultato tra due fasce di età o scolarità.</h2>
+</section>
+<section id="nella-pratica-clinica-abbracciare-le-inevitabili-approssimazioni" class="level2" data-number="3.15">
+<h2 data-number="3.15" class="anchored" data-anchor-id="nella-pratica-clinica-abbracciare-le-inevitabili-approssimazioni"><span class="header-section-number">3.15</span> <img src="../Figures/clinical_practice.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Nella pratica clinica: abbracciare le inevitabili approssimazioni</h2>
+<!-- Questo potrebbe essere follow-up del precedente in cui si generalizza. -->
+<p>Talvolta bisogna accettare l’approssimazione e farlo con giudizio e piuttosto utilizzare consapevolezza i risultati (es. fasce di età o altro).</p>
+<!-- (NOTA GIORGIO: PENSA AD ALTRI VARI CASI TIPICI che è utile mettere, tipo FAQ) -->
+</section>
+<section id="focus-quanto-simili-devono-essere-gli-individui-del-mio-campione-normativo-il-paradosso-della-similitudine." class="level2" data-number="3.16">
+<h2 data-number="3.16" class="anchored" data-anchor-id="focus-quanto-simili-devono-essere-gli-individui-del-mio-campione-normativo-il-paradosso-della-similitudine."><span class="header-section-number">3.16</span> <img src="../Figures/target.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Focus: quanto simili devono essere gli individui del mio campione normativo? Il paradosso della similitudine.</h2>
+<p>Un punto utile da approfondire è relativo alla scelta di quale debba essere il campione normativo per definire un deficit. Di base è ritenuto opportuno (nell’adulto) che siano quantomeno persone di età, scolarità simili e talvolta sesso. Perché queste variabili? Perché è noto che influenzino la performance attesa in test neuropsicologici. L’assunto di base è: per capire se la persona ha un deficit deve essere confrontata con un gruppo di riferimento che sia sufficientemente simile per rendere questo confronto sensato. A questo però consegue un’altra domanda: quanto deve essere simile questo campione normativo all’individuo da valutare? Lo scopo di questo Focus è mostrare come questa scelta è inevitabilmente arbitraria.</p>
+<p>Partiamo dall’altro caso discusso in questo capitolo e cioè la stima del <em>peggioramento</em>, che come vedremo è decisamente più semplice. In questo caso il confronto è di tipo <em>ipsativo</em> (un individuo con sé stesso). In assenza di dati precedenti all’evento/malattia di interesse possiamo stimare a partire da altri dati da persone simili, spesso proprio dai dati normativi, che in questo caso dovrebbero essere più simili possibili alla persona da valutare. Supponiamo di avere una persona con 75 anni di età, 8 anni di scolarità, una speciale storia clinica e personale con un sospetto disturbo di apprendimento. Per stimare un potenziale <em>peggioramento</em> il gruppo di confronto ideale sarà proprio un gruppo di persone con 75 anni di età, 8 di scolarità, disturbo di apprendimento e ogni altra variabile che mi aiuti a stimare esattamente cosa è atteso da quella persona. Non avendo i dati, quanto più ho un gruppo simile, quanto più è verosimile che stia stimando correttamente la performance attesa.</p>
+<p>Nel caso del <em>deficit</em> la situazione è però diversa. Fino a che punto dobbiamo spingerci per creare un gruppo di riferimento simile alla persona? La prassi e le convenzioni, oltre che il buon senso, ci evidenziano alcuni principi. Ad esempio, non possiamo usare con leggerezza dati normativi provenienti da un’altra cultura dal momento che varie differenze potrebbero alterare la stima e il senso del confronto: il sistema scolastico potrebbe essere diverso, potrebbero esserci diversità nell’utilizzo del linguaggio, etc. La <strong>neuropsicologia cross-culturale</strong> è nata proprio per tenere conto di questa importanza e dell’impatto nelle valutazioni (Franzen et al., 2021). Sappiamo anche che i dati normativi non devono essere troppo lontani nel tempo. Utilizzare dati di riferimento raccolti 25 anni prima può rendere il gruppo di riferimento troppo diverso (nel tempo può essere cambiata l’esposizione a situazioni di valutazione simili al test, l’esposizione a tecnologia, etc.; Flynn, 1987; Bratsberg &amp; Rogeberg, 2018). Tutte queste considerazioni possono sembrare ovvie e chiare, ma il punto qui è sottolineare che sono <em>arbitrarie</em>. Per mostrare questo punto è utile fare un esperimento mentale. Supponiamo cercassimo di utilizzare un principio (per la composizione dei dati normativi per identificare <em>deficit</em>), che sia simile a quello del peggioramento. Focalizziamo questo esempio su un caso di neuropsicologia dello sviluppo, ma si può estendere facilmente all’adulto. Per definire il gruppo di riferimento decidiamo di utilizzare, come di prassi, età e sesso (la scolarità non è inclusa dando per scontato che sia uguale). Alcuni test vanno però oltre ed includono altre variabili, ad esempio, l’istruzione dei genitori (es. Scarpa et al., 2017). Questo è, a livello intuitivo, perfettamente ragionevole: data una certa istruzione dei genitori ci si attende una performance cognitiva diversa e se vogliamo capire se c’è qualcosa di anomalo, dobbiamo tenere conto di questa variabile. Astraendo, se la variabile <span class="math inline">\(X\)</span> può avere un’influenza rilevante rispetto alla performance al test, allora dovrei considerarla per i dati normativi. Questo però potrebbe e, idealmente, dovrebbe essere esteso a qualsiasi numero di variabili al fine di ottenere una stima il più precisa possibile. Ad esempio, in bambini prematuri è possibile che la traiettoria di sviluppo cognitivo sia diversa e questo potrebbe essere considerato. Stessa cosa per bambini che hanno avuto problemi al parto, o che hanno avuto malattie importanti alla nascita. O che nascono in zone o paesi svantaggiati. Aggiungere queste variabili ci aiuterebbe ad avere stime più precise sì, ma ci porterebbe verso un paradosso: in questa maniera avremmo delle norme, talmente specifiche e precise che non sono più in grado di identificare realmente condizioni anomale. Ogni persona è del resto “normale”, se consideriamo tutte le sue caratteristiche e idiosincrasie. Nell’adulto, si può fare un simile ragionamento: se volessimo norme più simili possibile alla persona da valutare potremmo (ragionando per assurdo) sviluppare norme che considerino se la persona ha malattie sistemiche importanti, ha avuto traumi, condizioni di vita (es. stress lavorativo), fino a che ogni performance non sarà più anomala, date tutte le variabili che influenzano la performance.</p>
+<p>Il punto di questo esperimento mentale è chiarire che, nel caso dei dati normativi usati per stabilire cosa è la norma e cosa no (e quindi i <em>deficit</em>), la scelta delle variabili sarà sempre e inevitabilmente arbitraria e dovrà mantenere sempre una certa variabilità. Questo ragionamento non implica un giudizio su cosa sia giusto o sbagliato fare, ma invita ad essere consapevoli di questa arbitrarietà, importante per focalizzarsi sul punto realmente importante e cioè l’interpretazione del confronto. Quest’ultimo infatti dipenderà molto dalle variabili effettivamente incluse. Tornando al nostro esempio, inferire un deficit di sviluppo a partire da norme che contengono solo età, scolarità e sesso, non è la stessa cosa di inferirlo a partire da norme che contengono età, scolarità, sesso e istruzione dei genitori. Nel primo caso sappiamo che la stima sarà più severa (non importa l’istruzione dei tuoi genitori, sarai valutato ugualmente), mentre nel secondo caso è più conservativa. È utile ribadirlo: non c’è un “giusto” o “sbagliato” nel definire quali sono le variabili da inserire nelle norme per il <em>deficit</em>, ma sono due modi diversi di definire il gruppo di riferimento, con conseguenze interpretative.</p>
+</section>
+<section id="focus-diversi-concetti-di-normalità" class="level2" data-number="3.17">
+<h2 data-number="3.17" class="anchored" data-anchor-id="focus-diversi-concetti-di-normalità"><span class="header-section-number">3.17</span> <img src="../Figures/target.png" class="special-section-icon" style="vertical-align:-0.5em; margin-right:0.35em;;height:1.5em"> Focus: diversi concetti di normalità</h2>
+<!-- (ISPIRATI A CAPITANI/LAIACONA DA VALUTARE SE HA SENSO) -->
+<section id="focus-normalità-o-tipicità" class="level3" data-number="3.17.1">
+<h3 data-number="3.17.1" class="anchored" data-anchor-id="focus-normalità-o-tipicità"><span class="header-section-number">3.17.1</span> Focus: normalità o tipicità?</h3>
+<p>La parola normalità (anche etimologicamente) rimanda a come <em>si dovrebbe essere</em>. Usare la parola tipicità ha il vantaggio di suggerire di considerare anche l’altro lato (le persone eccezionalmente brave), perché loro non sono tipiche. E non ha connotazione di come si dovrebbe essere. Anche se a livello puramente speculativo, si può pensare che usare la parola tipico potrebbe migliorare aspetti interpretativi o di ragionamento clinico.</p>
+</section>
+<section id="focus-meglio-un-campione-numeroso-o-un-campione-simile-a-chi-vogliamo-valutare" class="level3" data-number="3.17.2">
+<h3 data-number="3.17.2" class="anchored" data-anchor-id="focus-meglio-un-campione-numeroso-o-un-campione-simile-a-chi-vogliamo-valutare"><span class="header-section-number">3.17.2</span> Focus: meglio un campione numeroso o un campione simile a chi vogliamo valutare?</h3>
+<p>La risposta è meglio un campione numeroso <em>e</em> simile a chi vogliamo valutare. Ma tra i due, meglio piccolo, ma con metodi adatti (es. Crawford) e considerando che si ha possibilmente bassa sensibilità.</p>
+</section>
+<section id="errori-comuni-utilizzare-i-punti-z-indiscriminatamente" class="level3" data-number="3.17.3">
+<h3 data-number="3.17.3" class="anchored" data-anchor-id="errori-comuni-utilizzare-i-punti-z-indiscriminatamente"><span class="header-section-number">3.17.3</span> Errori comuni: utilizzare i punti-z indiscriminatamente</h3>
+<!-- 
+### Errori comuni: utilizzo generico della performance (sotto cut-off) 
+(da valutare se mettere in sezione Interpretazione). 
+-->
+</section>
+<section id="errori-comuni-interpretazione-dei-punteggi-sotto-soglia-come-segno-di-un-deficit." class="level3" data-number="3.17.4">
+<h3 data-number="3.17.4" class="anchored" data-anchor-id="errori-comuni-interpretazione-dei-punteggi-sotto-soglia-come-segno-di-un-deficit."><span class="header-section-number">3.17.4</span> Errori comuni: interpretazione dei punteggi sotto soglia come segno di un deficit.</h3>
+</section>
+<section id="focus-la-soglia-più-corretta-è-al-5" class="level3" data-number="3.17.5">
+<h3 data-number="3.17.5" class="anchored" data-anchor-id="focus-la-soglia-più-corretta-è-al-5"><span class="header-section-number">3.17.5</span> Focus: la soglia più corretta è al 5%?</h3>
+<p>Dipende da cosa intendiamo come corretto: il 5% sì, ma altrimenti è arbitrario. Se vogliamo magari maggiore sensibilità potrebbe essere non ideale.</p>
+<!-- Focus: peggioramento o deficit?
+NOTA GIORGIO: Valutare se inserire. highlights con figure che mostrano come in un singolo punto non ci permette di distinguere tra queste due possibilità".
+-->
+</section>
+<section id="focus-normalità-nella-neuropsicologia-delladulto-e-delletà-evolutiva" class="level3" data-number="3.17.6">
+<h3 data-number="3.17.6" class="anchored" data-anchor-id="focus-normalità-nella-neuropsicologia-delladulto-e-delletà-evolutiva"><span class="header-section-number">3.17.6</span> Focus: normalità nella neuropsicologia dell’adulto e dell’età evolutiva</h3>
+<!-- inserisci differenze su concetto di normalità, valuta se inserire -->
+</section>
+<section id="focus-selezionare-i-partecipanti-per-i-dati-normativi" class="level3" data-number="3.17.7">
+<h3 data-number="3.17.7" class="anchored" data-anchor-id="focus-selezionare-i-partecipanti-per-i-dati-normativi"><span class="header-section-number">3.17.7</span> Focus: selezionare i partecipanti per i dati normativi</h3>
+<!-- inserire casi diversi di selezione e su come, mettere criteri stringenti non fanno altro che alzare le soglie e quindi rendere più "sensibili" i test. Cita anche Robust norming (prendi citazione da Weintraub 2025 (già in cartella references))
+ -->
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>qui per test comuni sono intesi test sviluppati secondo la Teoria Classica dei Test (vedi il paragrafo <a href="../chapters/Misurazione.html#teoria-classica-dei-test">Teoria Classica dei Test</a>, nel Capitolo 1).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>per essere precisi con il MoCA, così come in altri test, ad essere confrontato con il valore soglia è il <em>punteggio corretto</em> (si veda paragrafo punteggi-corretti). <!-- aggiusta questa frase --><a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>si noti che non è stato utilizzato il termine <em>più bassa</em> o <em>più alta</em> perché il significato dipende da come è costruito il punteggio del test. Generalmente nei test neuropsicologici un punteggio più basso corrisponde a una performance peggiore, ma non sempre è così. Per esempio punteggi basati sul tempo impiegato a svolgere un compito, oppure basati sul numero di errori commessi hanno punteggi peggiori quando sono alti. In questo caso la soglia va usata al contrario: punteggi superiori alla soglia sono considerati prestazioni deficitarie.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>si noti che non è stato utilizzato il termine <em>più bassa</em> o <em>più alta</em> perché il significato dipende da come è costruito il punteggio del test. Generalmente nei test neuropsicologici un punteggio più basso corrisponde a una performance peggiore, ma non sempre è così. Per esempio punteggi basati sul tempo impiegato a svolgere un compito, oppure basati sul numero di errori commessi hanno punteggi peggiori quando sono alti. In questo caso la soglia va usata al contrario: punteggi superiori alla soglia sono considerati prestazioni deficitarie.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>(Agosto 2026)<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>“The extent of the discrepancy between the level of performance expected for an adult and the level of the patient’s performance (which may be given in terms of the age at which the average child performs in a comparable manner) provides one measure of the amount of deficit the patient has sustained.”, traduzione: “La grandezza di questa discrepanza tra livello di prestazione attesa da un adulto e prestazione del paziente (che potrebbe essere definita come l’età a cui un bambino in media ha una prestazione simile) fornisce una misura dell’ammontare di deficit sostenuto dal paziente”. (Lezak, 2014).<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>“Surgical intervention stopped the bleeding but left him with memory impairments”, (Lezak, 2014).<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>World Health Organization (2013). <em>How to use the ICF: A practical manual for using the International Classification of Functioning, Disability and Health</em>. Disponibile su: <a href="https://cdn.who.int/media/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf" class="uri">https://cdn.who.int/media/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf</a><a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiato!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiato!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/Validita-Affidabilita.html" class="pagination-link" aria-label="Validità e affidabilità">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Validità e affidabilità</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/Bibliografia.html" class="pagination-link" aria-label="Bibliografia">
+        <span class="nav-page-text">Bibliografia</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/issues/new" class="toc-action"><i class="bi bi-github"></i>Segnala un problema</a></li><li><a href="https://github.com/giorgioarcara/oltre-i-punteggi-elementi/edit/main/chapters/Dati-Normativi.qmd" class="toc-action"><i class="bi empty"></i>Modifica questa pagina</a></li></ul></div></div></div></footer><div style="margin-top:2em; font-size:0.9em; text-align:center; color:gray;">
+Questo è un libro in fase di scrittura.<br>
+Per aggiornamenti visita: <a href="https://giorgioarcara.github.io/oip-book">giorgioarcara.github.io/oip-book</a><br>
+Ultimo aggiornamento: 13 November 2026, 12:02
+</div>
+
+
+
+
+</body></html>
