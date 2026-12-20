@@ -1,0 +1,15 @@
+<nav class="res-more" aria-label="Other resources">
+  <h2 class="res-more-title">Explore other resources</h2>
+  <div class="res-more-cards">
+  {% for cat in site.data.resources %}{% unless page.url == cat.url %}
+    <a class="res-more-card" href="{{ cat.url | relative_url }}">
+      <span class="res-icon"><i class="{{ cat.icon }}" aria-hidden="true"></i></span>
+      <span><strong>{{ cat.title }}</strong><span class="res-desc">{{ cat.desc }}</span></span>
+    </a>
+  {% endunless %}{% endfor %}
+  </div>
+  <div class="res-more-links">
+    <a href="{{ '/resources/' | relative_url }}">&larr; All resources</a>
+    <span>Looking for slides, guides and tutorials? See <a href="{{ '/misc/' | relative_url }}">Misc</a></span>
+  </div>
+</nav>
