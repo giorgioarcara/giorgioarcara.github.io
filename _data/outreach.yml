@@ -1,0 +1,355 @@
+# Outreach materials shown on outreach.qmd (talks, guides, tutorials, books).
+#
+# One entry per deck. Fields:
+#   id           short slug; the thumbnail is files/images/outreach/<id>.png
+#   title        shown on the card
+#   authors      who made it, as N. Surname (several: comma-separated); shown under the title
+#   description  one or two sentences
+#   date         YYYY-MM-DD (only the year is shown on the card)
+#   categories   [<Type>, <Language>]   Type: Talk | Course | Guide | Tutorial | Book   Language: English | Italiano
+#   path         main link (the "Slides" button): a URL outside this repo, never /files/...:
+#                  PDF -> GitHub release asset, https://github.com/<u>/<repo>/releases/latest/download/<file>.pdf
+#                         (or a GitHub blob URL if the PDF is tracked in its repo)
+#                  HTML deck -> GitHub Pages of its repo, https://<u>.github.io/<repo>/<path>.html
+#   image        thumbnail. Leave it at /files/images/outreach/<id>.png and run
+#                `python scripts/outreach_thumbs.py` to generate it from the first page of the PDF.
+#   thumbfrom    (optional) PDF/HTML to make the thumbnail from, when `path` is not a PDF
+#   mainlabel    (optional) text of the main button (default: "Slides" for talks, "Read" for books, otherwise "Open")
+#   videos       (optional) link to recorded videos ("Videos" button)
+#   repo         (optional) GitHub repository ("Repo" button)
+#   post         (optional) post on this site ("Read post" button)
+#   extra / extralabel  (optional) a second link, e.g. another language version
+#   featured     true -> also shown in the "Featured" row at the top (keep it to 3)
+#   license      (optional) only when it differs from the page default (CC BY-NC-SA 4.0), shown as a small tag
+#                on the card, e.g. "Code: MIT" when the code in the repo is MIT and the slides follow the default
+
+- id: oip-book
+  title: "Oltre i punteggi: elementi di psicometria e statistica per la neuropsicologia clinica"
+  authors: "G. Arcara"
+  description: "A free online book (in Italian) on the psychometrics and statistics behind clinical neuropsychological practice: measurement, validity and reliability, normative data, deficits and decline. A work in progress, also available as PDF and ePub."
+  date: "2026-11-13"
+  categories: [Book, Italiano]
+  path: https://giorgioarcara.github.io/oip-book/
+  image: /files/images/outreach/oip-book.png
+  repo: https://github.com/giorgioarcara/oltre-i-punteggi-elementi
+  featured: true
+
+- id: behds-book
+  title: "Introduction to Behavioural Data Science"
+  authors: "Adaptation by G. Arcara and C. Costa, book by R. Irizarry"
+  description: "A behavioural-science adaptation of Rafael A. Irizarry's Introduction to Data Science, written for the Behavioural Data Science course (University of Padua), in two parts (Introduction and Advanced): R, data wrangling and visualisation with reaction times, accuracy scores and survey data."
+  date: "2026-09-14"
+  categories: [Book, English]
+  path: https://intro-to-behds.github.io/
+  image: /files/images/outreach/behds-book.png
+  repo: https://github.com/intro-to-behds
+  featured: true
+
+- id: ai-coding-guide
+  title: "Good Practices for AI-Assisted Coding (Lab guide)"
+  authors: "G. Arcara"
+  description: "The ONDA Lab's short written guide on how to use AI tools for coding in research: define the problem first, trace before you trust, and keep the human in charge."
+  date: "2026-09-13"
+  categories: [Guide, English]
+  path: https://github.com/giorgioarcara/ONDALab-AI-guide/blob/main/Good_Practices_AI_Coding.pdf
+  image: /files/images/outreach/ai-coding-guide.png
+  repo: https://github.com/giorgioarcara/ONDALab-AI-guide
+
+- id: thesis-guide
+  title: "A Practical Guide to Writing a Thesis"
+  authors: "G. Arcara"
+  description: "Practical, step-by-step advice for students writing their thesis, from structure to figures and slides. Available in English and Italian."
+  date: "2026-09-06"
+  categories: [Guide, English, Italiano]
+  path: https://giorgioarcara.github.io/files/thesis-guide/practical-guide-thesis-writing.html
+  extra: https://giorgioarcara.github.io/files/thesis-guide/guida-pratica-tesi-laurea.html
+  extralabel: "Versione italiana"
+  thumbfrom: https://giorgioarcara.github.io/files/thesis-guide/practical-guide-thesis-writing.pdf
+  image: /files/images/outreach/thesis-guide.png
+  repo: https://github.com/giorgioarcara/tips-for-writing-a-thesis
+
+- id: ai-coding-talk
+  title: "Good Practices for AI-assisted Coding"
+  authors: "G. Arcara"
+  description: "A talk on the opportunities and pitfalls of using AI tools for coding in scientific research, with personal and Lab views on the issue."
+  date: "2026-06-05"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2026-AI-assisted-coding/releases/latest/download/AI_assisted_coding.pdf
+  repo: https://github.com/giorgioarcara/2026-AI-assisted-coding
+  image: /files/images/outreach/ai-coding-talk.png
+  post: /posts/presentations/ai-assisted-coding.html
+
+- id: terrible-code
+  title: "How to Write Terrible Code"
+  authors: "ONDA Lab"
+  description: "A short and humorous guide to good coding principles (and why you shouldn't write terrible code), by ONDA Lab and friends."
+  date: "2026-06-01"
+  categories: [Guide, English]
+  path: https://giorgioarcara.github.io/how-to-write-terrible-code/Slides/slides.html
+  image: /files/images/terrible_code.png
+  repo: https://github.com/giorgioarcara/how-to-write-terrible-code
+  post: /posts/presentations/how-to-write-terrible-code.html
+  featured: true
+
+- id: bettercode-summary
+  title: "Better Code, Better Science: a summary"
+  authors: "G. Arcara"
+  description: "Key points from Russell Poldrack's book on software engineering practices for researchers, summarised for the Lab."
+  date: "2026-06-01"
+  categories: [Guide, English]
+  path: https://github.com/giorgioarcara/ONDALab-AI-guide/blob/main/BetterCodeBetterScience_Summary.pdf
+  image: /files/images/outreach/bettercode-summary.png
+  repo: https://github.com/giorgioarcara/ONDALab-AI-guide
+
+- id: fair
+  title: "La mia esperienza con i dati FAIR"
+  authors: "G. Arcara"
+  description: "Un racconto dell'esperienza con i dati FAIR, sia come utilizzatore sia come curatore di dataset."
+  date: "2026-05-21"
+  categories: [Talk, Italiano]
+  path: https://github.com/giorgioarcara/2026-Unipd-Fair/releases/latest/download/Arcara-FAIR.pdf
+  repo: https://github.com/giorgioarcara/2026-Unipd-Fair
+  image: /files/images/outreach/fair.png
+  post: /posts/presentations/arcara-fair.html
+
+- id: github-guide
+  title: "GitHub Short Guide"
+  authors: "G. Arcara"
+  description: "A compass, not an encyclopedia: the minimal GitHub knowledge you need for version control in everyday research in neuroscience and psychology."
+  date: "2026-02-14"
+  categories: [Guide, English]
+  path: https://github.com/giorgioarcara/github-short-guide/blob/main/Github_Short_Guide.pdf
+  image: /files/images/outreach/github-guide.png
+  repo: https://github.com/giorgioarcara/github-short-guide
+
+- id: errori-test
+  title: "Errori comuni nell'utilizzo di test neuropsicologici"
+  authors: "G. Arcara"
+  description: "Gli errori più frequenti nell'uso e nell'interpretazione dei test neuropsicologici, e come evitarli."
+  date: "2025-11-29"
+  categories: [Talk, Italiano]
+  path: https://github.com/giorgioarcara/2025-Errori-Test-Neuropsicologici/blob/main/Errori_Test.pdf
+  image: /files/images/outreach/errori-test.png
+  repo: https://github.com/giorgioarcara/2025-Errori-Test-Neuropsicologici
+
+- id: coding-group-2025-09
+  title: "Coding Group: improving our coding habits"
+  authors: "G. Arcara"
+  description: "Update from the San Camillo / ONDA Lab coding group: what we learned about GitHub, good habits, and using LLMs for programming."
+  date: "2025-09-12"
+  categories: [Talk, English]
+  path: https://giorgioarcara.github.io/coding_group/Updates_2025_09_12/Slides/Slides_2025_09_12.html
+  image: /files/images/outreach/coding-group-2025-09.png
+  repo: https://github.com/giorgioarcara/coding_group
+
+- id: equiv-scores
+  title: "Equivalent Scores: regression model selection (tutorial)"
+  authors: "G. Arcara"
+  description: "Hands-on R tutorial for the regression-based method for normative data in clinical neuropsychology (Arcara, 2024)."
+  date: "2025-07-16"
+  categories: [Tutorial, English]
+  path: https://github.com/giorgioarcara/Reg-Method-Norm-Data-CodeApp/blob/main/Tutorial/Tutorial.pdf
+  image: /files/images/outreach/equiv-scores.png
+  repo: https://github.com/giorgioarcara/Reg-Method-Norm-Data-CodeApp
+  license: "Code: MIT"
+
+- id: mixed-models
+  title: "Mixed-Effect Models in R"
+  authors: "G. Arcara"
+  description: "A full course on linear mixed models in R, from linear models to assumptions, model selection and advanced topics. Comes with an R project to practise."
+  date: "2024-07-07"
+  categories: [Tutorial, English]
+  path: https://github.com/giorgioarcara/mixed-effect-models/blob/main/Mixed_effects_models.pdf
+  image: /files/images/outreach/mixed-models.png
+  repo: https://github.com/giorgioarcara/mixed-effect-models
+  license: "Code: MIT"
+
+- id: eeg-course
+  title: "Human Electrophysiology: analysing EEG/MEG data (course)"
+  authors: "G. Arcara"
+  description: "A full university course on EEG and MEG data analysis, with recorded lessons and slides: artifacts, filters and ICA, ERPs, time-frequency, MEG source estimation, connectivity and networks, plus practical recommendations. Comes with code examples on signal processing."
+  date: "2020-01-01"
+  categories: [Course, English]
+  path: https://drive.google.com/drive/folders/1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  mainlabel: "Slides"
+  videos: https://drive.google.com/drive/folders/1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ
+  image: /files/images/outreach/eeg-course.png
+  repo: https://github.com/giorgioarcara/EEG_signal_Processing
+  license: "Code: MIT"
+
+- id: fieldtrip
+  title: "FieldTrip Tutorial (draft)"
+  authors: "G. Arcara"
+  description: "An introductory tutorial to EEG/MEG analysis with the FieldTrip toolbox for MATLAB."
+  date: "2015-04-25"
+  categories: [Tutorial, English]
+  path: https://giorgioarcara.github.io/files/Fieldtrip%20Tutorial_DRAFT.pdf
+  image: /files/images/outreach/fieldtrip.png
+
+- id: linguistica
+  title: "Riflessioni sull'analisi statistica di dati linguistici e psicolinguistici"
+  authors: "G. Arcara"
+  description: "Seminario sull'analisi statistica in linguistica e psicolinguistica."
+  date: "2015-03-06"
+  categories: [Talk, Italiano]
+  path: https://giorgioarcara.github.io/files/Arcara%20Seminario%20Linguistica.pdf
+  image: /files/images/outreach/linguistica.png
+
+- id: bplot
+  title: "BPLOT Tutorial"
+  authors: "G. Arcara"
+  description: "Guida all'uso di BPLOT per creare grafici a partire da file di dati .avr: come ottenerlo, installarlo e utilizzarlo."
+  date: "2013-12-09"
+  categories: [Tutorial, Italiano]
+  path: https://giorgioarcara.github.io/files/BPLOT_tutorial.pdf
+  image: /files/images/outreach/bplot.png
+
+- id: plsgui
+  title: "PLSgui Tutorial"
+  authors: "G. Arcara"
+  description: "Tutorial sull'analisi PLS (Partial Least Squares) con PLSgui: introduzione teorica, installazione, preparazione dei file e uso del programma."
+  date: "2013-12-09"
+  categories: [Tutorial, Italiano]
+  path: https://giorgioarcara.github.io/files/PLSgui_tutorial.pdf
+  image: /files/images/outreach/plsgui.png
+
+- id: dmdx
+  title: "Guida introduttiva a DMDX"
+  authors: "G. Arcara"
+  description: "Guida introduttiva a DMDX, il software gratuito per esperimenti di psicologia."
+  date: "2009-01-01"
+  categories: [Tutorial, Italiano]
+  path: https://giorgioarcara.github.io/files/DMDX_tutorial%20(1).pdf
+  image: /files/images/outreach/dmdx.png
+
+# --- Courses (slide series; PDFs attached to each repo's latest release) ---
+
+- id: applied-psychometrics
+  title: "Applied Psychometrics (course)"
+  authors: "G. Arcara"
+  description: "Slides of a university course (University of Padua) on psychometrics for studying subclinical psychopathologies: tests and measurement, classical test theory and IRT, validity, reliability, factor analysis, normative data and thresholds, ROC analysis, Bayesian reasoning, detecting change and test interpretation."
+  date: "2026-05-08"
+  categories: [Course, English]
+  path: https://github.com/giorgioarcara/Slides-Applied-Psychometrics/releases/latest
+  mainlabel: "Slides"
+  thumbfrom: https://github.com/giorgioarcara/Slides-Applied-Psychometrics/releases/latest/download/00_Introduction.pdf
+  image: /files/images/outreach/applied-psychometrics.png
+  repo: https://github.com/giorgioarcara/Slides-Applied-Psychometrics
+
+- id: metodologia-ricerca-clinica
+  title: "Metodologia della ricerca clinica (corso)"
+  authors: "G. Arcara"
+  description: "Le slides del corso per la Scuola di Specializzazione in Neuropsicologia (Università di Padova): test e misurazione, scelta dei test, validità e affidabilità, valutare deficit e danni, simulazione e validità di performance, interpretazione, disegni di ricerca clinica, studi correlazionali e causalità, review e meta-analisi."
+  date: "2026-05-16"
+  categories: [Course, Italiano]
+  path: https://github.com/giorgioarcara/Slides-Metodologia-Ricerca-Clinica/releases/latest
+  mainlabel: "Slides"
+  thumbfrom: https://github.com/giorgioarcara/Slides-Metodologia-Ricerca-Clinica/releases/latest/download/01-Introduzione.pdf
+  image: /files/images/outreach/metodologia-ricerca-clinica.png
+  repo: https://github.com/giorgioarcara/Slides-Metodologia-Ricerca-Clinica
+
+- id: misurazioni-neuropsicologiche
+  title: "Misurazioni neuropsicologiche (corso)"
+  authors: "G. Arcara"
+  description: "Le slides di un modulo di Master (Università di Padova) sulla misurazione in neuropsicologia: dati normativi, percentili e soglie, punteggi equivalenti, con esempi in R."
+  date: "2026-07-24"
+  categories: [Course, Italiano]
+  path: https://github.com/giorgioarcara/slides-misurazioni-neuropsicologiche/releases/latest
+  mainlabel: "Slides"
+  thumbfrom: https://github.com/giorgioarcara/slides-misurazioni-neuropsicologiche/releases/latest/download/01-Misurazione_in_neuropsicologia.pdf
+  image: /files/images/outreach/misurazioni-neuropsicologiche.png
+  repo: https://github.com/giorgioarcara/slides-misurazioni-neuropsicologiche
+
+- id: forense
+  title: "Metodi statistici per la neuropsicologia forense (corso)"
+  authors: "G. Arcara"
+  description: "Le slides del corso universitario (Università di Padova) sui metodi statistici alla base della valutazione neuropsicologica forense: validità e affidabilità, confronto con i dati normativi, identificare condizioni di interesse, simulazione e validità di performance, scelta dei test e interpretazione. Con lezioni di Sara Lago."
+  date: "2026-11-07"
+  categories: [Course, Italiano]
+  path: https://github.com/giorgioarcara/Slides-Metodi-Statistici-Neuropsi-Forense/releases/latest
+  mainlabel: "Slides"
+  thumbfrom: https://github.com/giorgioarcara/Slides-Metodi-Statistici-Neuropsi-Forense/releases/latest/download/01-Introduzione.pdf
+  image: /files/images/outreach/forense.png
+  repo: https://github.com/giorgioarcara/Slides-Metodi-Statistici-Neuropsi-Forense
+
+- id: psicometria-pratica-clinica
+  title: "Psicometria per la pratica clinica (corso)"
+  authors: "G. Arcara"
+  description: "Un corso (Spazio Iris, 2025) su come valutare le qualità psicometriche dei test, leggere in modo critico standardizzazioni e tavole normative italiane e integrare i risultati ai test con le altre informazioni cliniche."
+  date: "2025-11-29"
+  categories: [Course, Italiano]
+  path: https://github.com/giorgioarcara/Slides-Spazio-Iris-2025/releases/latest/download/01-Spazio-Iris-Arcara-2025-Psicometria-per-la-pratica-clinica_nopause.pdf
+  image: /files/images/outreach/psicometria-pratica-clinica.png
+  repo: https://github.com/giorgioarcara/Slides-Spazio-Iris-2025
+
+# --- Talks ---
+
+- id: stiamo-misurando
+  title: "Stiamo veramente misurando quello che ci interessa? Riflessioni sul testing neuropsicologico"
+  authors: "G. Arcara"
+  description: "Riflessioni sulla validità dei test neuropsicologici usati in Italia, a partire da casi concreti come il MoCA: perché le proprietà di misura sono spesso trascurate e come muoversi da qui."
+  date: "2025-10-09"
+  categories: [Talk, Italiano]
+  path: https://github.com/giorgioarcara/2025-Spazio-Iris-Misurazione/releases/latest/download/2025-Spazio-Iris-Misurazione.pdf
+  image: /files/images/outreach/stiamo-misurando.png
+  repo: https://github.com/giorgioarcara/2025-Spazio-Iris-Misurazione
+
+- id: soglie-cutoff
+  title: "Soglie e cut-off nella clinica neuropsicologica"
+  authors: "G. Arcara"
+  description: "Perché usiamo soglie e categorie, come si ottengono (dati normativi o confronto tra gruppi noti) e cosa comportano per l'interpretazione dei test."
+  date: "2026-05-12"
+  categories: [Talk, Italiano]
+  path: https://github.com/giorgioarcara/2026-NICLA-Soglie-Cutoff/releases/latest/download/Arcara-Soglie-Cutoff-NICLA-2026.pdf
+  image: /files/images/outreach/soglie-cutoff.png
+  repo: https://github.com/giorgioarcara/2026-NICLA-Soglie-Cutoff
+
+- id: open-data
+  title: "Open Data (?)"
+  authors: "G. Arcara"
+  description: "A short talk on sharing data as a researcher in a clinical research hospital: can you really share health data? With a worked example."
+  date: "2026-05-26"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2026-Open-Data/releases/latest/download/Arcara-OpenData.pdf
+  image: /files/images/outreach/open-data.png
+  repo: https://github.com/giorgioarcara/2026-Open-Data
+
+- id: cognitive-reserve
+  title: "Building resilience through experience: the concept of cognitive reserve"
+  authors: "G. Arcara"
+  description: "What cognitive reserve is, how it is measured and why it matters, with a critical look at its open questions (measurement, direction of effects, other factors). Invited talk at the 21st International Workshop on Neonatology, Cagliari."
+  date: "2025-10-22"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2025-Cognitive-Reserve-Neonatology/releases/latest/download/Arcara-Cognitive-Reserve-Neonatology-2025.pdf
+  image: /files/images/outreach/cognitive-reserve.png
+  repo: https://github.com/giorgioarcara/2025-Cognitive-Reserve-Neonatology
+
+- id: rediscovering-overlooked
+  title: "Rediscovering the overlooked in neuropsychology: how better methods can enhance clinical practice"
+  authors: "G. Arcara"
+  description: "A PhD seminar (Università della Campania Luigi Vanvitelli) on neglected methodological aspects of neuropsychological tests in Italy: normative data, validity, demographic adjustments and how better methods improve clinical practice."
+  date: "2025-02-18"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2025-Unicampania-Rediscovering-Overlooked/releases/latest/download/Arcara-Rediscovering-the-Overlooked-2025.pdf
+  image: /files/images/outreach/rediscovering-overlooked.png
+  repo: https://github.com/giorgioarcara/2025-Unicampania-Rediscovering-Overlooked
+
+- id: source-estimation
+  title: "Introduction to source estimation (EEG/MEG)"
+  authors: "G. Arcara"
+  description: "A webinar on EEG/MEG source estimation: the main concepts, recommendations and practical tips (and issues) for analysing your data."
+  date: "2023-05-01"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2023-Source-Estimation-Webinar/releases/latest/download/Arcara-Introduction-to-Source-Estimation.pdf
+  image: /files/images/outreach/source-estimation.png
+  repo: https://github.com/giorgioarcara/2023-Source-Estimation-Webinar
+
+- id: grants-tips
+  title: "Grants: tips and tricks"
+  authors: "G. Arcara"
+  description: "Practical advice on writing grant applications: the right mindset, choosing the right call, preparing early, finding partners, understanding the evaluation criteria and the reviewers."
+  date: "2026-03-01"
+  categories: [Talk, English]
+  path: https://github.com/giorgioarcara/2026-Grants-Tips-and-Tricks/releases/latest/download/Arcara-Grants-Tips-and-Tricks.pdf
+  image: /files/images/outreach/grants-tips.png
+  repo: https://github.com/giorgioarcara/2026-Grants-Tips-and-Tricks
