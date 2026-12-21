@@ -1,0 +1,37 @@
+{%- comment -%}
+  One card of /resources/talks-courses-books/ (port of card() in the ONDA Lab outreach-listing.ejs).
+  Parameters: item (an entry of _data/outreach.yml), feat (true for the Featured row).
+{%- endcomment -%}
+{%- assign item = include.item -%}
+{%- assign t = "" -%}
+{%- for c in item.categories -%}
+  {%- if c == "Talk" or c == "Course" or c == "Guide" or c == "Tutorial" or c == "Book" -%}{%- assign t = c -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if t == "" -%}{%- assign t = "Talk" -%}{%- endif -%}
+{%- assign langs = "" -%}{%- assign codes = "" -%}
+{%- for c in item.categories -%}
+  {%- if c == "English" -%}{%- assign langs = langs | append: " English" -%}{%- assign codes = codes | append: '<span class="ol-lang" title="English">EN</span>' -%}{%- endif -%}
+  {%- if c == "Italiano" -%}{%- assign langs = langs | append: " Italiano" -%}{%- assign codes = codes | append: '<span class="ol-lang" title="Italiano">IT</span>' -%}{%- endif -%}
+{%- endfor -%}
+{%- assign path_dc = item.path | downcase -%}
+{%- if item.mainlabel -%}{%- assign label = item.mainlabel -%}
+{%- elsif t == "Book" -%}{%- assign label = "Read" -%}
+{%- elsif t == "Talk" or t == "Course" or path_dc contains "slides" -%}{%- assign label = "Slides" -%}
+{%- else -%}{%- assign label = "Open" -%}{%- endif -%}
+{%- assign label_dc = label | downcase -%}
+{%- if label_dc contains "slides" -%}{%- assign icon = "fa-solid fa-person-chalkboard" -%}
+{%- elsif t == "Book" -%}{%- assign icon = "fa-solid fa-book-open" -%}
+{%- else -%}{%- assign icon = "fa-solid fa-file-lines" -%}{%- endif -%}
+{%- assign post = item.post -%}
+{%- if post and post contains "://" -%}{%- elsif post -%}{%- assign post = "https://sancamilloirccs-ondalab.github.io" | append: post -%}{%- endif -%}
+{%- assign ext = 'target="_blank" rel="noopener"' -%}
+<article class="ol-card{% if include.feat %} ol-card--feat{% endif %}" data-type="{{ t }}" data-lang="{{ langs | strip }}">
+<a class="ol-thumb" href="{{ item.path }}" {{ ext }} aria-label="Open: {{ item.title | escape }}" tabindex="-1"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"><span class="ol-type ol-type--{{ t | downcase }}">{{ t }}</span>{% if include.feat %}<span class="ol-star"><i class="fa-solid fa-star"></i> Featured</span>{% endif %}</a>
+<div class="ol-body">
+<div class="ol-meta"><span class="ol-year">{{ item.date | slice: 0, 4 }}</span>{{ codes }}{% if item.license %}<span class="ol-license" title="License">{{ item.license | escape }}</span>{% endif %}</div>
+<h3 class="ol-title"><a href="{{ item.path }}" {{ ext }}>{{ item.title | escape }}</a></h3>
+{% if item.authors %}<p class="ol-authors">{{ item.authors | escape }}</p>{% endif %}
+<p class="ol-desc">{{ item.description | escape }}</p>
+<div class="ol-actions"><a class="ol-btn ol-btn--main" href="{{ item.path }}" {{ ext }}><i class="{{ icon }}"></i> {{ label | escape }}</a>{% if item.videos %}<a class="ol-btn" href="{{ item.videos }}" {{ ext }}><i class="fa-solid fa-circle-play"></i> Videos</a>{% endif %}{% if item.extra %}<a class="ol-btn" href="{{ item.extra }}" {{ ext }}><i class="fa-solid fa-language"></i> {{ item.extralabel | default: "Other version" | escape }}</a>{% endif %}{% if item.repo %}<a class="ol-btn" href="{{ item.repo }}" {{ ext }}><i class="fa-brands fa-github"></i> Repo</a>{% endif %}{% if post %}<a class="ol-btn" href="{{ post }}" {{ ext }}><i class="fa-solid fa-comment"></i> Post</a>{% endif %}</div>
+</div>
+</article>

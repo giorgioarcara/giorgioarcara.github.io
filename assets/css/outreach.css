@@ -1,0 +1,163 @@
+/* outreach.css: styles for /resources/talks-courses-books/
+   Port of outreach.css from the ONDA Lab site (same colours and cards),
+   adapted to this site: the hero sits inside the content column (no full-width band),
+   the grid has 2 columns because of the profile sidebar, no dark mode,
+   Font Awesome icons instead of Bootstrap icons. Loaded only by that page. */
+
+#outreach {
+  --ol-navy: #0f3b5f;
+  --ol-ink: #3d4a56;
+  --ol-muted: #6c7a86;
+  --ol-line: #d9e4ec;
+  --ol-card: #fff;
+  --ol-tint: #eef4f9;
+  --ol-talk: #1b5f8c;
+  --ol-course: #b03a48;
+  --ol-guide: #17806d;
+  --ol-tutorial: #a8620a;
+  --ol-book: #7b3f9e;
+  --ol-chip-bg: #fff;
+}
+
+/* the hero carries the title, so the layout's page title is hidden on this page */
+.archive > .page__title { display: none; }
+
+#outreach a { text-decoration: none; }
+#outreach h1, #outreach h2, #outreach h3 { border-bottom: 0; padding-bottom: 0; }
+
+/* -- Hero ------------------------------------------------------------- */
+#outreach .hero-band {
+  position: relative; padding: 2rem 1.25rem 2rem; text-align: center; overflow: hidden; border-radius: 14px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 60%),
+    linear-gradient(160deg, #dcebf7 0%, #eaf3fa 45%, #f6f9fc 100%);
+  border: 1px solid #dbe7f0;
+}
+#outreach .hero-band .waves { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#outreach .hero-band .waves path { fill: none; stroke: #1b4f72; stroke-width: 1.5; opacity: .09; }
+#outreach .hero-band .waves g { animation: ol-drift 18s ease-in-out infinite alternate; }
+#outreach .hero-band .waves g + g { animation-duration: 24s; animation-direction: alternate-reverse; }
+@keyframes ol-drift { from { transform: translateX(-3%); } to { transform: translateX(3%); } }
+
+#outreach .hero-inner { position: relative; max-width: 760px; margin: 0 auto; }
+#outreach .hero-kicker { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: #1b5f8c; margin-bottom: .35rem; }
+#outreach .hero-band h1 { font-size: 2.1rem; font-weight: 700; color: #0f3b5f; margin: 0 0 .5rem; }
+#outreach .hero-band .intro { font-size: 1rem; line-height: 1.5; color: #3d4a56; margin: 0 auto 1.25rem; text-wrap: balance; }
+#outreach .hero-band .intro a { color: #0f3b5f; font-weight: 600; text-decoration: underline; }
+
+#outreach .stats { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+#outreach .stats li { min-width: 6.2rem; padding: .45rem .8rem; margin: 0; background: rgba(255,255,255,.75);
+  border: 1px solid #d5e2ec; border-radius: 12px; }
+#outreach .stats b { display: block; font-size: 1.45rem; line-height: 1.1; color: #0f3b5f; font-variant-numeric: tabular-nums; }
+#outreach .stats span { font-size: .8rem; color: #5a6874; }
+
+/* -- Layout ----------------------------------------------------------- */
+#outreach .ol-section { margin-top: 2rem; }
+#outreach .ol-h2 { font-size: 1.4rem; font-weight: 700; color: var(--ol-navy); margin: 0 0 1rem; }
+
+#outreach .ol-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+/* the Featured row (3 items) fits on one line */
+#outreach .ol-grid--feat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+#outreach .ol-grid--feat .ol-desc { -webkit-line-clamp: 2; }
+@media (max-width: 1000px) { #outreach .ol-grid--feat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { #outreach .ol-grid, #outreach .ol-grid--feat { grid-template-columns: 1fr; } }
+
+/* -- Cards ------------------------------------------------------------ */
+#outreach .ol-card { display: flex; flex-direction: column; background: var(--ol-card);
+  border: 1px solid var(--ol-line); border-radius: 12px; overflow: hidden;
+  transition: box-shadow .2s ease, transform .2s ease, opacity .45s ease, translate .45s ease; }
+#outreach .ol-card[hidden] { display: none; }
+#outreach .ol-card:hover { box-shadow: 0 12px 28px rgba(15,59,95,.14); transform: translateY(-3px); }
+#outreach .ol-card--feat { border-top: 4px solid var(--ol-talk); }
+#outreach .ol-card--feat[data-type="Guide"] { border-top-color: var(--ol-guide); }
+#outreach .ol-card--feat[data-type="Course"] { border-top-color: var(--ol-course); }
+#outreach .ol-card--feat[data-type="Tutorial"] { border-top-color: var(--ol-tutorial); }
+#outreach .ol-card--feat[data-type="Book"] { border-top-color: var(--ol-book); }
+
+/* thumbnail: the first page "lying" on a tinted desk, never cropped */
+#outreach .ol-thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden;
+  background: radial-gradient(circle at 30% 20%, #fff 0%, var(--ol-tint) 70%); }
+#outreach .ol-thumb img { position: absolute; inset: 9% 10% 0; width: 80%; height: 91%; max-width: none;
+  object-fit: contain; object-position: center top; filter: drop-shadow(0 4px 10px rgba(15,59,95,.18));
+  transition: transform .35s ease; }
+#outreach .ol-card:hover .ol-thumb img { transform: scale(1.06) translateY(-2%); }
+
+#outreach .ol-type { position: absolute; top: .6rem; left: .6rem; padding: .15rem .6rem; border-radius: 999px;
+  font-size: .72rem; font-weight: 700; letter-spacing: .02em; color: #fff; background: var(--ol-talk); }
+#outreach .ol-type--guide { background: var(--ol-guide); }
+#outreach .ol-type--course { background: var(--ol-course); }
+#outreach .ol-type--tutorial { background: var(--ol-tutorial); }
+#outreach .ol-type--book { background: var(--ol-book); }
+#outreach .ol-star { position: absolute; top: .6rem; right: .6rem; padding: .15rem .6rem; border-radius: 999px;
+  font-size: .72rem; font-weight: 700; color: #7a5200; background: #ffe7a3; }
+
+#outreach .ol-body { display: flex; flex-direction: column; flex: 1; padding: .85rem 1.1rem 1rem; }
+#outreach .ol-meta { display: flex; align-items: center; gap: .4rem; font-size: .78rem; color: var(--ol-muted); margin-bottom: .25rem; }
+#outreach .ol-year { font-weight: 700; margin-right: .2rem; }
+#outreach .ol-lang { padding: 0 .4rem; border: 1px solid var(--ol-line); border-radius: 5px; font-size: .68rem;
+  font-weight: 700; letter-spacing: .04em; }
+#outreach .ol-license { margin-left: auto; padding: 0 .45rem; border: 1px solid var(--ol-line); border-radius: 5px;
+  font-size: .68rem; font-weight: 700; color: var(--ol-muted); white-space: nowrap; }
+#outreach .ol-title { font-size: 1.02rem; font-weight: 700; line-height: 1.3; margin: 0 0 .35rem; }
+#outreach .ol-title a { color: var(--ol-navy); font-weight: 700; }
+#outreach .ol-title a:hover { text-decoration: underline; }
+#outreach .ol-authors { font-size: .8rem; color: var(--ol-muted); margin: -.15rem 0 .4rem; }
+#outreach .ol-desc { font-size: .86rem; line-height: 1.45; color: var(--ol-ink); margin: 0 0 .85rem;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#outreach .ol-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; }
+#outreach .ol-btn { display: inline-flex; align-items: center; gap: .3rem; padding: .22rem .65rem; font-size: .78rem;
+  border: 1px solid var(--ol-line); border-radius: 8px; color: var(--ol-navy);
+  transition: background .15s ease, border-color .15s ease; }
+#outreach .ol-btn:hover { background: var(--ol-tint); border-color: var(--ol-talk); }
+#outreach .ol-btn--main { background: #0f3b5f; border-color: #0f3b5f; color: #fff; }
+#outreach .ol-btn--main:hover { background: #1b5f8c; border-color: #1b5f8c; color: #fff; }
+
+/* -- Toolbar ---------------------------------------------------------- */
+#outreach .ol-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 0 0 1.25rem; }
+#outreach .ol-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+#outreach .ol-chip { padding: .25rem .75rem; font-size: .8rem; border: 1px solid var(--ol-line); border-radius: 999px;
+  background: var(--ol-chip-bg); color: var(--ol-ink); cursor: pointer; transition: all .15s ease; }
+#outreach .ol-chip:hover { border-color: var(--ol-talk); }
+#outreach .ol-chip.is-active { background: var(--ol-navy); border-color: var(--ol-navy); color: var(--ol-card); }
+#outreach .ol-chip--talk.is-active { background: var(--ol-talk); border-color: var(--ol-talk); }
+#outreach .ol-chip--guide.is-active { background: var(--ol-guide); border-color: var(--ol-guide); }
+#outreach .ol-chip--course.is-active { background: var(--ol-course); border-color: var(--ol-course); }
+#outreach .ol-chip--tutorial.is-active { background: var(--ol-tutorial); border-color: var(--ol-tutorial); }
+#outreach .ol-chip--book.is-active { background: var(--ol-book); border-color: var(--ol-book); }
+#outreach .ol-n { display: inline-block; min-width: 1.4em; margin-left: .2rem; font-size: .72rem; font-weight: 700; opacity: .75; }
+#outreach .ol-search { position: relative; flex: 1 1 220px; max-width: 320px; margin: 0; }
+#outreach .ol-search i { position: absolute; left: .7rem; top: 50%; transform: translateY(-50%); color: var(--ol-muted); font-size: .8rem; }
+#outreach .ol-search input { width: 100%; margin: 0; padding: .3rem .8rem .3rem 2rem; font-size: .8rem; color: var(--ol-ink);
+  background: var(--ol-chip-bg); border: 1px solid var(--ol-line); border-radius: 999px; box-shadow: none; }
+#outreach .ol-search input:focus { outline: 2px solid var(--ol-talk); outline-offset: 1px; }
+#outreach .ol-empty { text-align: center; color: var(--ol-muted); padding: 2rem 0; }
+#outreach .ol-empty[hidden] { display: none; }
+#outreach .ol-reset { border: 0; background: none; color: var(--ol-talk); text-decoration: underline; cursor: pointer; }
+
+/* -- License note ----------------------------------------------------- */
+#outreach .ol-license-note { display: flex; gap: .75rem; align-items: flex-start; margin: 2.5rem 0 0; padding: 1rem 1.2rem;
+  border: 1px solid var(--ol-line); border-left: 4px solid var(--ol-talk); border-radius: 10px; background: var(--ol-tint); }
+#outreach .ol-license-note i { font-size: 1.2rem; color: var(--ol-talk); line-height: 1.4; }
+#outreach .ol-license-note p { margin: 0; font-size: .85rem; line-height: 1.5; color: var(--ol-ink); }
+#outreach .ol-license-note strong { color: var(--ol-navy); }
+#outreach .ol-license-note a { color: var(--ol-talk); font-weight: 700; }
+
+/* -- Call to action --------------------------------------------------- */
+#outreach .ol-cta { margin: 2.5rem 0 1rem; padding: 1.5rem 1.4rem; text-align: center; border-radius: 14px;
+  background: linear-gradient(135deg, #0f3b5f 0%, #1b5f8c 100%); color: #fff; }
+#outreach .ol-cta h2 { color: #fff; font-size: 1.3rem; margin: 0 0 .35rem; }
+#outreach .ol-cta p { margin: 0 0 1rem; opacity: .9; color: #fff; font-size: .95rem; }
+#outreach .ol-cta a { display: inline-flex; align-items: center; gap: .35rem; margin: .2rem .3rem; padding: .4rem 1.05rem;
+  border-radius: 999px; font-weight: 700; font-size: .9rem; background: #fff; color: #0f3b5f; }
+#outreach .ol-cta a.ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.7); }
+#outreach .ol-cta a:hover { opacity: .9; }
+
+/* -- Entrance animation (cards fade up as they scroll in) ------------- */
+#outreach.ol-anim .ol-card.ol-pending { opacity: 0; translate: 0 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  #outreach .hero-band .waves g { animation: none; }
+  #outreach .ol-card, #outreach .ol-thumb img { transition: none; }
+  #outreach.ol-anim .ol-card.ol-pending { opacity: 1; translate: none; }
+}

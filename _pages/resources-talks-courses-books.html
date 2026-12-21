@@ -1,0 +1,147 @@
+---
+layout: archive
+title: "Talks, courses & books"
+permalink: /resources/talks-courses-books/
+author_profile: true
+---
+{%- comment -%}
+  Content lives in _data/outreach.yml, a verbatim copy of outreach.yml from the ONDA Lab site
+  (thumbnails in files/images/outreach/). To update: copy both from the ONDA Lab repo.
+  Cards: _includes/outreach-card.html. Styles: assets/css/outreach.css.
+{%- endcomment -%}
+{%- assign items = site.data.outreach | sort: "date" | reverse -%}
+{%- assign featured = items | where_exp: "i", "i.featured == true" -%}
+{%- assign types = "Talk,Course,Guide,Tutorial,Book" | split: "," -%}
+<link rel="stylesheet" href="{{ '/assets/css/outreach.css' | relative_url }}">
+
+<div id="outreach">
+
+<section class="hero-band">
+  <svg class="waves" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+    <g><path d="M-80,140 C240,60 420,240 720,170 S1200,40 1520,120"/>
+       <path d="M-80,300 C300,220 520,380 820,300 S1260,200 1520,280"/></g>
+    <g><path d="M-80,220 C200,180 460,300 760,240 S1180,150 1520,200"/></g>
+  </svg>
+  <div class="hero-inner">
+    <span class="hero-kicker">Open slides &amp; materials</span>
+    <h1>Talks, courses &amp; books</h1>
+    <p class="intro">Talks, courses, guides, tutorials and books I made, many of them with the
+      <a href="https://sancamilloirccs-ondalab.github.io/" target="_blank" rel="noopener">ONDA Lab</a>, on coding,
+      open science, neuropsychology and data analysis. Everything is free to browse, and most of it lives on
+      <a href="https://github.com/giorgioarcara" target="_blank" rel="noopener">GitHub</a>.</p>
+    <ul class="stats" aria-label="Materials on this page">
+      <li><b data-stat="Talk">0</b><span>talks</span></li>
+      <li><b data-stat="Course">0</b><span>courses</span></li>
+      <li><b data-stat="Guide">0</b><span>guides</span></li>
+      <li><b data-stat="Tutorial">0</b><span>tutorials</span></li>
+      <li><b data-stat="Book">0</b><span>books</span></li>
+    </ul>
+  </div>
+</section>
+
+{% if featured.size > 0 %}
+<section class="ol-section ol-featured" aria-labelledby="ol-feat-h">
+<h2 id="ol-feat-h" class="ol-h2">Featured</h2>
+<div class="ol-grid ol-grid--feat">
+{% for item in featured %}{% include outreach-card.html item=item feat=true %}{% endfor %}
+</div>
+</section>
+{% endif %}
+
+<section class="ol-section" aria-labelledby="ol-all-h">
+<h2 id="ol-all-h" class="ol-h2">All materials</h2>
+<div class="ol-toolbar" role="toolbar" aria-label="Filter materials">
+<div class="ol-chips" data-group="type"><button type="button" class="ol-chip is-active" aria-pressed="true" data-value="">All <span class="ol-n">{{ items.size }}</span></button>{% for t in types %}{% assign n = items | where_exp: "i", "i.categories contains t" | size %}{% if n > 0 %}<button type="button" class="ol-chip ol-chip--{{ t | downcase }}" aria-pressed="false" data-value="{{ t }}">{{ t }}s <span class="ol-n">{{ n }}</span></button>{% endif %}{% endfor %}</div>
+<div class="ol-chips" data-group="lang"><button type="button" class="ol-chip is-active" aria-pressed="true" data-value="">Any language</button><button type="button" class="ol-chip" aria-pressed="false" data-value="English">English</button><button type="button" class="ol-chip" aria-pressed="false" data-value="Italiano">Italiano</button></div>
+<label class="ol-search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input type="search" placeholder="Search talks, courses, guides, tutorials, books…" aria-label="Search materials"></label>
+</div>
+<div class="ol-grid ol-all">
+{% for item in items %}{% include outreach-card.html item=item %}{% endfor %}
+</div>
+<p class="ol-empty" hidden>Nothing matches these filters. <button type="button" class="ol-reset">Show everything</button></p>
+</section>
+
+<div class="ol-license-note" role="note" aria-label="License">
+  <i class="fa-brands fa-creative-commons" aria-hidden="true"></i>
+  <p><strong>License.</strong> Unless stated otherwise, the materials on this page are shared under
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>:
+    you are welcome to use and adapt them for non-commercial purposes, including teaching in universities and
+    schools and the training of clinicians, as long as you credit the source and share adaptations under the same
+    license. Where an item is tagged “Code: MIT”, the code in its repository is released under the MIT License.</p>
+</div>
+<section class="ol-cta">
+  <h2>Want me to give a talk or run a workshop?</h2>
+  <p>I am happy to share what I learn on coding practices, open science, psychometrics and data analysis.</p>
+  <a href="{{ '/contact/' | relative_url }}"><i class="fa-solid fa-envelope"></i> Get in touch</a>
+  <a class="ghost" href="https://github.com/giorgioarcara" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> More on GitHub</a>
+</section>
+
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById("outreach");
+  if (!root) return;
+  var cards = Array.prototype.slice.call(root.querySelectorAll(".ol-all .ol-card"));
+
+  /* hero counters (count up once) */
+  root.querySelectorAll("[data-stat]").forEach(function (el) {
+    var target = cards.filter(function (c) { return c.dataset.type === el.dataset.stat; }).length;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) { el.textContent = target; return; }
+    var n = 0, step = Math.max(1, Math.ceil(target / 20));
+    var t = setInterval(function () { n = Math.min(target, n + step); el.textContent = n; if (n >= target) clearInterval(t); }, 45);
+  });
+
+  /* filters: one type chip + one language chip + free-text search */
+  var state = { type: "", lang: "", q: "" };
+  var empty = root.querySelector(".ol-empty");
+  var input = root.querySelector(".ol-search input");
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (!state.type || c.dataset.type === state.type) &&
+               (!state.lang || (" " + c.dataset.lang + " ").indexOf(" " + state.lang + " ") !== -1) &&
+               (!state.q || c.textContent.toLowerCase().indexOf(state.q) !== -1);
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    if (empty) empty.hidden = shown > 0;
+  }
+  root.querySelectorAll(".ol-chips").forEach(function (group) {
+    group.addEventListener("click", function (e) {
+      var chip = e.target.closest(".ol-chip");
+      if (!chip) return;
+      group.querySelectorAll(".ol-chip").forEach(function (b) { b.classList.remove("is-active"); b.setAttribute("aria-pressed", "false"); });
+      chip.classList.add("is-active"); chip.setAttribute("aria-pressed", "true");
+      state[group.dataset.group] = chip.dataset.value;
+      apply();
+    });
+  });
+  if (input) input.addEventListener("input", function () { state.q = input.value.trim().toLowerCase(); apply(); });
+  var reset = root.querySelector(".ol-reset");
+  if (reset) reset.addEventListener("click", function () {
+    state = { type: "", lang: "", q: "" };
+    if (input) input.value = "";
+    root.querySelectorAll(".ol-chips").forEach(function (g) {
+      g.querySelectorAll(".ol-chip").forEach(function (b, i) { b.classList.toggle("is-active", i === 0); b.setAttribute("aria-pressed", i === 0 ? "true" : "false"); });
+    });
+    apply();
+  });
+
+  /* cards fade up as they scroll into view */
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    root.classList.add("ol-anim");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.remove("ol-pending"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -40px 0px" });
+    root.querySelectorAll(".ol-card").forEach(function (c, i) {
+      c.classList.add("ol-pending");
+      c.style.transitionDelay = (i % 2) * 70 + "ms";
+      io.observe(c);
+    });
+  }
+})();
+</script>
