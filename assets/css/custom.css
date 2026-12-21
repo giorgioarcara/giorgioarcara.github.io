@@ -35,3 +35,29 @@ html {
 .page__title {
   font-size: 1.4rem !important; /* adjust as you like */
 }
+/* ==========================================================================
+   Resources section (/resources/, /resources/code/)
+   ========================================================================== */
+
+.archive p.res-subtitle { font-size: 1.05rem; color: #7a8288; font-style: italic; margin-top: -.4rem; }
+
+/* Code page: flat list with tags (entries in _data/code.yml) */
+.code-list { list-style: none; margin: 1.5rem 0 2rem; padding: 0; }
+.code-list .code-item { padding: .9rem 0 1rem; margin: 0; border-bottom: 1px solid #e4e6e7; }
+.code-list .code-item:first-child { border-top: 1px solid #e4e6e7; }
+.code-head { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .45rem; }
+.code-head a.code-name { font-size: 1.08rem; font-weight: 700; color: #494e51; text-decoration: none; margin-right: .3rem; }
+.code-head a.code-name:hover { color: #9B0014; }
+.code-tag { display: inline-block; padding: .05rem .55rem; border-radius: 999px; font-size: .7rem; font-weight: 700;
+  letter-spacing: .02em; color: #fff; line-height: 1.6; }
+.code-tag--clinical  { background: #b03a48; }
+.code-tag--meeg      { background: #1b5f8c; }
+.code-tag--pipelines { background: #17806d; }
+.code-tag--methods   { background: #7b3f9e; }
+.code-tag--snippets  { background: #a8620a; }
+.code-tag--lang      { background: #fff; color: #6a7075; border: 1px solid #d3d6d8; }
+.code-stage { font-size: .78rem; font-style: italic; color: #7a8288; margin-left: .2rem; }
+.archive p.code-desc { margin: .35rem 0 .4rem; font-size: .92rem; line-height: 1.5; }
+.code-links { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-size: .85rem; }
+.code-links a::before { content: "\2192\00a0"; color: #9B0014; }
+.archive p.code-foot { font-size: .9rem; color: #6a7075; }

@@ -1,0 +1,104 @@
+# Entries of the Code page (/resources/code/), shown in alphabetical order by name.
+# Fields:
+#   name   shown in bold
+#   area   one of: Clinical | MEEG | Pipelines | Methods | Snippets   (coloured tag)
+#   langs  optional list of languages (grey tags), e.g. [R, Matlab, Python]
+#   stage  optional development stage, shown in small muted text
+#   desc   one or two sentences
+#   note   optional short remark, shown in italics after the description
+#   links  list of {label, url}; the first one is also the link on the name
+
+- name: "Code collections"
+  area: Snippets
+  langs: [R, Matlab]
+  desc: "Code snippets developed over the years, kept public so that they can be reused: miscellaneous R code, Matlab functions, and snippets in several other languages."
+  links:
+    - {label: R-code-Misc, url: "https://github.com/giorgioarcara/R-code-Misc"}
+    - {label: Matlab-code-Misc, url: "https://github.com/giorgioarcara/Matlab-code-Misc"}
+    - {label: Other-code-misc, url: "https://github.com/giorgioarcara/Other-code-misc"}
+
+- name: "cnp"
+  area: Methods
+  langs: [R]
+  stage: "work in progress"
+  desc: "Clinical Neuropsychology Psychometrics: an R package for building regression-based norms and testing new normative methods (adjustment for age, education and sex, Equivalent Scores, simulation of normative data). Installed from GitHub."
+  links:
+    - {label: GitHub, url: "https://github.com/giorgioarcara/cnp"}
+
+- name: "EEG signal processing"
+  area: Pipelines
+  desc: "Scripts illustrating basic concepts of signal processing applied to EEG, mostly adapted from the code of Mike Cohen's book Analyzing Neural Time Series."
+  links:
+    - {label: GitHub, url: "https://github.com/giorgioarcara/EEG_signal_Processing"}
+
+- name: "EEG-NPSY tutorial"
+  area: MEEG
+  langs: [Python, R, Matlab]
+  desc: "An ONDA Lab tutorial for EEG data analysis, with the same analyses in Python, R and Matlab."
+  links:
+    - {label: Tutorial, url: "https://sancamilloirccs-ondalab.github.io/tutorial_EEG-NPSY/"}
+    - {label: GitHub, url: "https://github.com/SanCamilloIRCCS-OndaLab/tutorial_EEG-NPSY"}
+
+- name: "erpR"
+  area: MEEG
+  langs: [R]
+  desc: "An R package for ERP (Event Related Potentials) analysis and graphics, including topoplots. A bit outdated, but still useful."
+  links:
+    - {label: Details, url: "/erpr/"}
+
+- name: "GEMS, Tele-GEMS and Auto-GEMS"
+  area: Clinical
+  desc: "Open-access cognitive screening tests: in-person, remote and self-administered versions, with materials in several languages and online calculators."
+  note: "Collaborative projects with groups beyond the ONDA Lab; the website is a temporary page."
+  links:
+    - {label: Website, url: "https://giorgioarcara.github.io/gems-tests/"}
+    - {label: GEMS app, url: "https://giorgioarcara.shinyapps.io/GEMS_app/"}
+    - {label: Tele-GEMS app, url: "https://sonia-montemurro.shinyapps.io/Tele-GEMS_Shiny/"}
+    - {label: OSF GEMS, url: "https://osf.io/4t5a8/"}
+    - {label: OSF Tele-GEMS, url: "https://osf.io/t3bma/"}
+    - {label: OSF Auto-GEMS, url: "https://osf.io/fq8g7/"}
+
+- name: "Gondola"
+  area: MEEG
+  langs: [Matlab]
+  stage: "final stages"
+  desc: "A Matlab toolbox to facilitate brain network analysis. Maintained by Alessandro Tonin and Ettore Napoli."
+  links:
+    - {label: GitHub, url: "https://github.com/giorgioarcara/Gondola"}
+
+- name: "Herbert"
+  area: MEEG
+  stage: "under development"
+  desc: "An EEG Reproducible Brain Exploration Research Toolbox: modular, multiverse pipelines for connectivity and network analysis of resting-state M/EEG data. Maintained by Alessandro Tonin and Ettore Napoli."
+  links:
+    - {label: Docs, url: "https://sancamilloirccs-ondalab.github.io/Herbert/"}
+    - {label: GitHub, url: "https://github.com/SanCamilloIRCCS-OndaLab/Herbert"}
+
+- name: "Improving Equivalent Scores"
+  area: Methods
+  langs: [R]
+  desc: "Code and materials of the regression-based method for normative data described in Arcara (2024): the simulations of the article, the code of the online app with tutorials, and the app itself."
+  links:
+    - {label: Online app, url: "https://giorgioarcara.shinyapps.io/Reg-Method-App/"}
+    - {label: Simulations, url: "https://github.com/giorgioarcara/Reg-Method-Norm-Data-Sim"}
+    - {label: Code & tutorials, url: "https://github.com/giorgioarcara/Reg-Method-Norm-Data-CodeApp"}
+
+- name: "MEG fingerprinting tutorial"
+  area: Pipelines
+  desc: "Brainstorm scripts accompanying the article on the influence of the head model on MEG-derived functional connectivity fingerprinting, reproducing the three approaches compared in the paper."
+  links:
+    - {label: GitHub, url: "https://github.com/giorgioarcara/fingerprinting_tutorial_omega"}
+
+- name: "MEG Lab code"
+  area: Pipelines
+  desc: "Code snippets of the MEG Lab of IRCCS San Camillo."
+  links:
+    - {label: GitHub, url: "https://github.com/giorgioarcara/MEG-Lab-SC-code"}
+
+- name: "San Camillo Apps"
+  area: Clinical
+  desc: "The interactive web applications of IRCCS San Camillo; the Clinical Support section has the apps for clinical practice, such as the normative data calculator for the MoCA."
+  note: "The collection is being restructured, so apps and links may change."
+  links:
+    - {label: Open, url: "https://app.hsancamillo.it/"}
+    - {label: Clinical Support, url: "https://app.hsancamillo.it/#apps-clinical"}

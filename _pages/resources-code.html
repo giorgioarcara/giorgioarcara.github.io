@@ -1,0 +1,36 @@
+---
+layout: archive
+title: "Code"
+permalink: /resources/code/
+author_profile: true
+---
+{%- comment -%} Entries live in _data/code.yml. Styles: .code-* in assets/css/custom.css. {%- endcomment -%}
+{%- assign entries = site.data.code | sort_natural: "name" -%}
+<p class="res-subtitle">Software, toolboxes and analysis code</p>
+
+<p>In the spirit of Open Science, I share my code (even scratches) on
+<a href="https://github.com/giorgioarcara">GitHub</a>. Many of these projects are developed with the
+<a href="https://sancamilloirccs-ondalab.github.io/">ONDA Lab</a> at IRCCS San Camillo.</p>
+
+<ul class="code-list">
+{%- for e in entries %}
+  <li class="code-item">
+    <div class="code-head">
+      <a class="code-name" href="{{ e.links[0].url }}">{{ e.name }}</a>
+      <span class="code-tag code-tag--{{ e.area | downcase }}">{{ e.area }}</span>
+      {%- for l in e.langs %}<span class="code-tag code-tag--lang">{{ l }}</span>{% endfor %}
+      {%- if e.stage %}<span class="code-stage">{{ e.stage }}</span>{% endif %}
+    </div>
+    <p class="code-desc">{{ e.desc }}{% if e.note %} <em>{{ e.note }}</em>{% endif %}</p>
+    <div class="code-links">
+      {%- for l in e.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>
+
+<p class="code-foot">An ONDA Lab working group is preparing the Lab analysis pipelines, which will be listed here when
+ready. More public code is on <a href="https://github.com/giorgioarcara">my GitHub profile</a> and on the
+<a href="https://github.com/SanCamilloIRCCS-OndaLab">ONDA Lab GitHub organisation</a>.</p>
+
+<p><a href="{{ '/resources/' | relative_url }}">&larr; All resources</a></p>
