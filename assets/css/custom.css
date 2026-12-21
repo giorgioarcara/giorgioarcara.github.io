@@ -61,3 +61,15 @@ html {
 .code-links { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-size: .85rem; }
 .code-links a::before { content: "\2192\00a0"; color: #9B0014; }
 .archive p.code-foot { font-size: .9rem; color: #6a7075; }
+
+/* Resources overview: two cards */
+.res-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; margin: 1.6rem 0 2rem; }
+@media (max-width: 600px) { .res-cards { grid-template-columns: 1fr; } }
+.res-card { display: block; padding: 1.3rem 1.4rem; border: 1px solid #e4e6e7; border-top: 3px solid #9B0014;
+  border-radius: .6rem; background: #fff; text-decoration: none !important; color: inherit !important;
+  transition: box-shadow .18s ease, transform .18s ease; }
+.res-card:hover { box-shadow: 0 10px 24px rgba(73,78,81,.15); transform: translateY(-2px); }
+.res-card .res-icon { display: inline-flex; align-items: center; justify-content: center; width: 2.8rem; height: 2.8rem;
+  border-radius: 50%; background: #f5e5e7; color: #9B0014; font-size: 1.2rem; margin-bottom: .6rem; }
+.res-card strong { display: block; font-size: 1.2rem; font-weight: 700; color: #494e51; margin-bottom: .3rem; }
+.res-card span.res-desc { display: block; font-size: .92rem; line-height: 1.45; color: #6a7075; }

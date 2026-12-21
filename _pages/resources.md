@@ -9,24 +9,24 @@ redirect_from:
 
 {% include base_path %}
 
-<p class="res-subtitle">Resources developed with the ONDA Lab</p>
+<p class="res-subtitle">Code and materials, many of them developed with the ONDA Lab</p>
 
-The tools, pipelines and materials I develop with the
-[ONDA Lab](https://sancamilloirccs-ondalab.github.io/) at IRCCS San Camillo are
-grouped in four areas.
+Here you can find the code I developed over the years and the slides, guides, tutorials and books I made,
+many of them with the [ONDA Lab](https://sancamilloirccs-ondalab.github.io/) at IRCCS San Camillo.
 
 <div class="res-cards">
-{% for cat in site.data.resources %}
-  <a class="res-card" href="{{ cat.url | relative_url }}">
-    <span class="res-icon"><i class="{{ cat.icon }}" aria-hidden="true"></i></span>
-    <strong>{{ cat.title }}</strong>
-    <span class="res-desc">{{ cat.desc }}</span>
+  <a class="res-card" href="{{ '/resources/code/' | relative_url }}">
+    <span class="res-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+    <strong>Code</strong>
+    <span class="res-desc">Software, toolboxes and analysis code: R packages, Matlab toolboxes, M/EEG pipelines, clinical tools</span>
   </a>
-{% endfor %}
+  <a class="res-card" href="{{ '/resources/talks-courses-books/' | relative_url }}">
+    <span class="res-icon"><i class="fa-solid fa-person-chalkboard" aria-hidden="true"></i></span>
+    <strong>Talks, courses &amp; books</strong>
+    <span class="res-desc">Slides of talks and courses, guides, tutorials and books on coding, open science, neuropsychology and data analysis</span>
+  </a>
 </div>
 
 ## Other resources
 
-In the [code](/code) page, you can find some code I developed over the years.
-\\
-In the [misc](/misc) page, you can find miscellaneous resources (including slides, presentations, and others).
+In the [misc](/misc) page you can find my blog and a collection of free resources for research in neuroscience and rehabilitation.
